@@ -1,0 +1,12 @@
+{
+  "name": "Worldwire",
+  "tagline": "The world's headlines on one map",
+  "contactEmail": "",
+  "hoursBack": 24,
+  "filesPerHour": 2,
+  "ads": {
+    "mode": "placeholder",
+    "client": "",
+    "slots": { "A": "", "B": "", "C": "" }
+  }
+}

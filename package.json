@@ -1,0 +1,21 @@
+{
+  "name": "worldwire-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static, build-time generated world news map. No server. Rebuilt on a schedule.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "puppeteer": "^25.19.0"
+  }
+}
