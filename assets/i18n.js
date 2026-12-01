@@ -710,4 +710,9 @@ var L11={
 en:{'num.trillion':'{v} trillion'},ar:{'num.trillion':'{v} \u062A\u0631\u064A\u0644\u064A\u0648\u0646'},fr:{'num.trillion':'{v} billions'},es:{'num.trillion':'{v} billones'},de:{'num.trillion':'{v} Bio.'},tr:{'num.trillion':'{v} trilyon'},ur:{'num.trillion':'{v} \u0679\u0631\u06CC\u0644\u06CC\u0646'},ru:{'num.trillion':'{v} \u0442\u0440\u043B\u043D'}
 };
 for(var _l11 in L11){if(L[_l11])for(var _k11 in L11[_l11])L[_l11][_k11]=L11[_l11][_k11]}
+
+var L12={
+en:{'tick.gold':'Gold','tick.daily':'Daily reference'},ar:{'tick.gold':'\u0627\u0644\u0630\u0647\u0628','tick.daily':'\u0645\u0631\u062C\u0639\u064A \u064A\u0648\u0645\u064A'},fr:{'tick.gold':'Or','tick.daily':'R\u00e9f\u00e9rence quotidienne'},es:{'tick.gold':'Oro','tick.daily':'Referencia diaria'},de:{'tick.gold':'Gold','tick.daily':'T\u00e4gliche Referenz'},tr:{'tick.gold':'Alt\u0131n','tick.daily':'G\u00fcnl\u00fck referans'},ur:{'tick.gold':'\u0633\u0648\u0646\u0627','tick.daily':'\u0631\u0648\u0632\u0627\u0646\u06C1 \u062D\u0648\u0627\u0644\u06C1'},ru:{'tick.gold':'\u0417\u043e\u043b\u043e\u0442\u043e','tick.daily':'\u0414\u043d\u0435\u0432\u043d\u043e\u0439 \u0440\u0435\u0444\u0435\u0440\u0435\u043d\u0441'}
+};
+for(var _l12 in L12){if(L[_l12])for(var _k12 in L12[_l12])L[_l12][_k12]=L12[_l12][_k12]}
 })();

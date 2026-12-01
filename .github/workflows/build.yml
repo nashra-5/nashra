@@ -1,12 +1,14 @@
-name: Build and deploy Worldwire
+name: Build and deploy
 on:
   schedule:
-    - cron: '23 * * * *'
+    - cron: "17,47 * * * *"   # twice an hour; GitHub may delay or skip runs
   workflow_dispatch:
+  push:
+    branches: [main]
 permissions:
+  contents: read
   pages: write
   id-token: write
-  contents: read
 concurrency:
   group: pages
   cancel-in-progress: true
@@ -14,30 +16,18 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 22
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Install Argos Translate (Arabic headlines)
-        run: |
-          pip install argostranslate
-          python3 - <<'PY'
-          from argostranslate import package
-          p=[p for p in package.get_available_packages() if p.from_code=='en' and p.to_code=='ar'][0]
-          package.install_from_path(p.download())
-          print('ar model installed')
-          PY
-      - name: Build site (fresh GDELT data)
-        run: BASE_PATH=/worldwire SITE_URL=https://bebo-45.github.io node build.mjs
-      - name: Translate any new headlines to Arabic
-        run: python3 scripts/translate-ar.py
-      - name: Rebuild with fresh translations
-        run: BASE_PATH=/worldwire SITE_URL=https://bebo-45.github.io node build.mjs
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+          node-version: 24
+      - id: pages
+        uses: actions/configure-pages@v6
+      - run: npm install --no-audit --no-fund
+      - run: node build.mjs
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
@@ -48,4 +38,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

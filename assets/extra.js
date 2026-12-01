@@ -115,6 +115,48 @@ function fillCmp(){var box=document.getElementById('vscmp-body');if(!box||!D||!D
     vscmpVC=cc;renderCmp(box,cc);paintPicker(card)})}}
 fillCmp();
 
+// ---- trading-style ticker (country pages) ----
+(function(){
+function _wwRenderTicker(){
+  var tk=document.getElementById('vsticker');if(!tk||!D||!D.cmp)return;
+  var fx=D.fx||{},pfx=D.pfx||{};
+  function per(a,b,src){src=src||fx;var rA=a==='EUR'?1:src[a],rB=b==='EUR'?1:src[b];return rA&&rB?rB/rA:null}
+  function fmtP(v){return v>=1000000?(v/1e6).toFixed(2)+'M':v>=1000?v.toLocaleString('en-US',{maximumFractionDigits:0}):v>=100?v.toFixed(1):v>=1?v.toFixed(2):v.toPrecision(4)}
+  var items=[];
+  function add(l,p,c){items.push({l:l,p:p,c:c})}
+  var lc=D.cmp.cur;
+  if(lc){var v=per('USD',lc),pv=per('USD',lc,pfx);if(v)add('USD/'+lc,fmtP(v),pv?(v/pv-1)*100:null)}
+  var g=fx.XAU&&fx.USD?fx.USD/fx.XAU:null,gp=pfx.XAU&&pfx.USD?pfx.USD/pfx.XAU:null;
+  if(g)add(T_('tick.gold'),'$'+fmtP(g),gp?(g/gp-1)*100:null);
+  var bt=fx.BTC&&fx.USD?fx.USD/fx.BTC:null,bp=pfx.BTC&&pfx.USD?pfx.USD/pfx.BTC:null;
+  if(bt)add('BTC','$'+fmtP(bt),bp?(bt/bp-1)*100:null);
+  if(!items.length){tk.style.display='none';return}
+  var prev=tk.__items;
+  tk.__items=items;
+  if(JSON.stringify(prev)===JSON.stringify(items)&&tk.querySelector('.tk-wrap'))return;
+  function ih(it){
+    var col=it.c==null?'var(--mu)':it.c>=0?'#4ade80':'#fb7185';
+    var ar=it.c==null?'':it.c>=0?' \u25B2 ':' \u25BC ';
+    return '<span style="margin-inline-end:26px;white-space:nowrap">'+esc(it.l)+' <b>'+esc(it.p)+'</b> <span style="color:'+col+';font-weight:700">'+ar+(it.c==null?'':Math.abs(it.c).toFixed(2)+'%')+'</span></span>'}
+  var html=items.map(ih).join('')+'<span class="note" style="font-size:11px">'+esc(T_('tick.daily'))+'</span><span style="margin-inline-end:26px"></span>';
+  tk.innerHTML='<div class="tk-wrap" style="display:inline-block;white-space:nowrap;will-change:transform">'+html+html+'</div>';
+  if(tk.__raf)cancelAnimationFrame(tk.__raf);
+  var wrap=tk.querySelector('.tk-wrap'),x=0,last=0;
+  function step(ts){if(!wrap.isConnected)return;
+    if(!last)last=ts;var dt=ts-last;last=ts;
+    x-=dt*0.03;var w=wrap.scrollWidth/2;if(w>0&&-x>=w)x+=w;
+    wrap.style.transform='translateX('+x+'px)';
+    tk.__raf=requestAnimationFrame(step)}
+  tk.__raf=requestAnimationFrame(step);
+}
+var _tkEl=document.getElementById('vsticker');
+if(_tkEl){
+  _wwRenderTicker();
+  var _lg=document.getElementById('wwlang');
+  if(_lg)_lg.addEventListener('change',function(){setTimeout(_wwRenderTicker,60)});
+}
+})();
+
 // ---- currency converter page ----
 (function(){
   var amt=document.getElementById('conv-amt');if(!amt||!D||!D.fx)return;

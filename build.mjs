@@ -27,9 +27,30 @@ const WB = fs.existsSync('data/wb.json') ? JSON.parse(fs.readFileSync('data/wb.j
 const WB2X = fs.existsSync('data/wb2.json') ? JSON.parse(fs.readFileSync('data/wb2.json', 'utf8')) : {};
 const WB2 = {}; for (const k in WB) { const w = WB[k]; if (w && (w.pop || w.gdp)) { const x = WB2X[k] || {}; WB2[k] = [w.pop || 0, w.gdp ? Math.round(w.gdp) : 0, x.gdp ? Math.round(x.gdp) : null, x.life ? +x.life.toFixed(1) : null, x.unemp ? +x.unemp.toFixed(1) : null, x.infl ? +x.infl.toFixed(1) : null, x.popgrow ? +x.popgrow.toFixed(2) : null]; } }
 const FXJ = fs.existsSync('data/fxlatest.json') ? JSON.parse(fs.readFileSync('data/fxlatest.json', 'utf8')) : null;
+// Live builds (no WW_CACHE): refresh the Frankfurter v2 blend + previous-day rates for the ticker. Cached files are the fallback.
+if (!process.env.WW_CACHE) {
+  try {
+    const r = await fetch('https://api.frankfurter.dev/v2/rates?base=eur');
+    const j = await r.json();
+    const rates = {}; for (const x of j) rates[x.quote] = x.rate;
+    fs.writeFileSync('data/fx2.json', JSON.stringify({ date: j[0].date, rates }));
+    for (let back = 1; back <= 4; back++) {
+      const d = new Date(new Date(j[0].date).getTime() - back * 864e5).toISOString().slice(0, 10);
+      const rp = await fetch('https://api.frankfurter.dev/v2/rates?base=eur&date=' + d);
+      const jp = await rp.json();
+      if (Array.isArray(jp) && jp.length) {
+        const pr = {}; for (const x of jp) pr[x.quote] = x.rate;
+        fs.writeFileSync('data/fx2prev.json', JSON.stringify({ date: jp[0].date, rates: pr }));
+        break;
+      }
+    }
+    console.log('fx refreshed', j[0].date);
+  } catch (e) { console.log('fx refresh failed, using cached:', e.message); }
+}
 const FX2 = fs.existsSync('data/fx2.json') ? JSON.parse(fs.readFileSync('data/fx2.json', 'utf8')) : null;
 // ECB daily rates win where present; Frankfurter v2 blended reference fills the rest (EGP, NGN, ...). Blend commercial use allowed per frankfurter.dev FAQ.
 const FXR = Object.assign({}, FX2 ? FX2.rates : {}, FXJ ? (FXJ.rates || FXJ) : {});
+const FXP = fs.existsSync('data/fx2prev.json') ? JSON.parse(fs.readFileSync('data/fx2prev.json', 'utf8')).rates : null;
 const FXD = (FXJ && FXJ.date) || (FX2 && FX2.date) || '';
 
 // ---------- data ----------
@@ -194,10 +215,10 @@ for (const c of cpages) {
   const general = c.stories.filter(s => !s.topics.length).slice(0, 15);
   page({
     path: `/country/${c.slug}/`, active: '/countries/', title: `${c.name}: latest headlines | ${cfg.name}`, desc: `Latest headlines about ${c.name}, with links to the original publishers. Updated ${hhmm(last)}.`,
-    json: JSON.stringify({ colors: COLORS, cmp: { cc: c.code, iso2: ISO2[c.code] || '', cur: CUR[c.code] || '', name: c.name }, wb: WB2, fx: FXR, ic: ISOCUR, inm: INM, i2g: I2G }),
+    json: JSON.stringify({ colors: COLORS, pfx: FXP, cmp: { cc: c.code, iso2: ISO2[c.code] || '', cur: CUR[c.code] || '', name: c.name }, wb: WB2, fx: FXR, ic: ISOCUR, inm: INM, i2g: I2G }),
     body: `<h1 class="page" style="color:var(--cty)" data-i18n="cty" data-v='{"cc":"${c.code}","c":"${esc(c.name)}"}'>${esc(c.name)}</h1><p class="lede"><span data-i18n="ctry.lede" data-v='{"n":${c.counts.all},"h":${cfg.hoursBack},"c":"${esc(c.name)}","cc":"${c.code}"}'>${c.counts.all} headlines in the last ${cfg.hoursBack} hours where ${esc(c.name)} is the main place mentioned.</span> &nbsp; ${star('c:' + c.code, c.name, H_(`/country/${c.slug}/`))}</p>
 <p class="note" style="max-width:860px"><span data-i18n="ctry.about" data-v='{"n":${c.counts.all},"h":${cfg.hoursBack},"s":${new Set(c.stories.map(s => s.dom)).size},"c":"${esc(c.name)}","cc":"${c.code}"}'>${c.counts.all} headlines about ${esc(c.name)} in the last ${cfg.hoursBack} hours, from ${new Set(c.stories.map(s => s.dom)).size} different news sites. Most-covered topics:</span> ${TOPICS.filter(t => c.counts[t.id] > 0).map(t => `<b style="color:${cols2[t.id]}" data-i18n="nav.${t.id}">${t.name}</b>`).join(' · ')}</p>
-${cmix(c)}<div class="card" id="vscmp" data-cc="${c.code}" style="margin-top:14px"><h3 data-i18n="cmp.title" data-v='{"c":"${esc(c.name)}","cc":"${c.code}"}'>You and ${esc(c.name)}</h3><div id="vscmp-body"></div><p class="fine" data-i18n="cmp.src" data-v='{"d":"${FXD}"}'>Indicators: World Bank (CC-BY-4.0). Rates: ECB + Frankfurter blended daily reference, ${FXD}.</p></div>${adSlot('C')}<div class="lay"><div>${adSlot('A')}${secs.map(([t, l]) => `<h2 class="sec" style="color:${t.color}" data-i18n="nav.${t.id}">${t.name}</h2>${l.map(s => rowHtml(s, t.id)).join('')}`).join('')}${general.length ? `<h2 class="sec" data-i18n="ctry.trending" data-v='{"c":"${esc(c.name)}","cc":"${c.code}"}'>Trending talk in ${esc(c.name)}</h2>${general.sort((a, b) => b.sources - a.sources).map(s => rowHtml(s, 'general')).join('')}` : ''}</div><aside>${adSlot('B')}</aside></div>`
+${cmix(c)}<div class="card" id="vsticker" style="--c:var(--mkt);margin-top:14px;padding:8px 14px;overflow:hidden;font-size:14px"></div><div class="card" id="vscmp" data-cc="${c.code}" style="margin-top:14px"><h3 data-i18n="cmp.title" data-v='{"c":"${esc(c.name)}","cc":"${c.code}"}'>You and ${esc(c.name)}</h3><div id="vscmp-body"></div><p class="fine" data-i18n="cmp.src" data-v='{"d":"${FXD}"}'>Indicators: World Bank (CC-BY-4.0). Rates: ECB + Frankfurter blended daily reference, ${FXD}.</p></div>${adSlot('C')}<div class="lay"><div>${adSlot('A')}${secs.map(([t, l]) => `<h2 class="sec" style="color:${t.color}" data-i18n="nav.${t.id}">${t.name}</h2>${l.map(s => rowHtml(s, t.id)).join('')}`).join('')}${general.length ? `<h2 class="sec" data-i18n="ctry.trending" data-v='{"c":"${esc(c.name)}","cc":"${c.code}"}'>Trending talk in ${esc(c.name)}</h2>${general.sort((a, b) => b.sources - a.sources).map(s => rowHtml(s, 'general')).join('')}` : ''}</div><aside>${adSlot('B')}</aside></div>`
   });
 }
 // ---------- currency converter ----------
