@@ -1,7 +1,7 @@
 // Fetch GDELT GKG 15-minute files (static files, no API key, no rate limit) and parse them.
 import zlib from 'node:zlib';
 const BASE = 'https://data.gdeltproject.org/gdeltv2/';
-const UA = 'worldwire-build/1.0 (static news index; contact via site)';
+const UA = 'nashra-build/1.0 (static news index; contact via site)';
 
 async function get(url, tries = 3) {
   for (let i = 0; i < tries; i++) {

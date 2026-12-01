@@ -57,7 +57,7 @@ export const LEARN = [
 <h2>Why it matters for headlines</h2><p>When a headline says a team is "top on goal difference" or "relegated on head-to-head", it is using these rules. The Football section of this site links to the original match and league reports.</p>` },
 ];
 export const INFO = {
-about: `<p>Worldwire is an automatic index of news headlines, shown on a world map. Every few hours a program collects the latest headlines from thousands of news sites around the world, sorts them into World, Football, Markets, Crashes, Crypto and Countries, and builds new pages. Each headline links to the original publisher, and the publisher is credited next to it.</p>
+about: `<p>Nashra is an automatic index of news headlines, shown on a world map. Every few hours a program collects the latest headlines from thousands of news sites around the world, sorts them into World, Football, Markets, Crashes, Crypto and Countries, and builds new pages. Each headline links to the original publisher, and the publisher is credited next to it.</p>
 <p>We do not copy or rewrite articles. Only the headline, the source name and the link are shown. The guides in the Learn section are written by hand.</p>
 <p>The automatic sorting is imperfect. Some headlines land in the wrong section or country. If you see a mistake, please tell us (see Contact).</p>`,
 editorial: `<h2>Where headlines come from</h2><p>Headlines come from the GDELT Project, a free public index of news coverage from around the world, which publishes its data for unrestricted use with credit. We use its list of recently published articles, which includes the title, the source website and the places mentioned.</p>

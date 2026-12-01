@@ -3,7 +3,7 @@
 //  - Frankfurter (ECB reference rates): FX history
 //  - US Treasury FiscalData: total public debt (open data, free for commercial use)
 // Indicators (moving averages, RSI, ranges) are computed here, not fetched.
-const UA = { 'user-agent': 'WorldwireBuild/1.0 (static site build)' };
+const UA = { 'user-agent': 'NashraBuild/1.0 (static site build)' };
 async function getJson(url, tries = 3) {
   for (let i = 0; i < tries; i++) {
     try { const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(25000) }); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); }

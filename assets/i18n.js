@@ -715,4 +715,7 @@ var L12={
 en:{'tick.gold':'Gold','tick.daily':'Daily reference'},ar:{'tick.gold':'\u0627\u0644\u0630\u0647\u0628','tick.daily':'\u0645\u0631\u062C\u0639\u064A \u064A\u0648\u0645\u064A'},fr:{'tick.gold':'Or','tick.daily':'R\u00e9f\u00e9rence quotidienne'},es:{'tick.gold':'Oro','tick.daily':'Referencia diaria'},de:{'tick.gold':'Gold','tick.daily':'T\u00e4gliche Referenz'},tr:{'tick.gold':'Alt\u0131n','tick.daily':'G\u00fcnl\u00fck referans'},ur:{'tick.gold':'\u0633\u0648\u0646\u0627','tick.daily':'\u0631\u0648\u0632\u0627\u0646\u06C1 \u062D\u0648\u0627\u0644\u06C1'},ru:{'tick.gold':'\u0417\u043e\u043b\u043e\u0442\u043e','tick.daily':'\u0414\u043d\u0435\u0432\u043d\u043e\u0439 \u0440\u0435\u0444\u0435\u0440\u0435\u043d\u0441'}
 };
 for(var _l12 in L12){if(L[_l12])for(var _k12 in L12[_l12])L[_l12][_k12]=L12[_l12][_k12]}
+
+var L13={ar:{brand:'\u0646\u0634\u0631\u0629'},ur:{brand:'\u0646\u0634\u0631\u0629'},ru:{brand:'\u041d\u0430\u0448\u0440\u0430'}};
+for(var _l13 in L13){if(L[_l13])for(var _k13 in L13[_l13])L[_l13][_k13]=L13[_l13][_k13]}
 })();
