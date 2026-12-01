@@ -20,10 +20,29 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Argos Translate (Arabic headlines)
+        run: |
+          pip install argostranslate
+          python3 - <<'PY'
+          from argostranslate import package
+          p=[p for p in package.get_available_packages() if p.from_code=='en' and p.to_code=='ar'][0]
+          package.install_from_path(p.download())
+          print('ar model installed')
+          PY
       - id: pages
         uses: actions/configure-pages@v6
-      - run: npm install --no-audit --no-fund
+      - run: npm install --omit=dev --no-audit --no-fund
       - run: node build.mjs
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+      - name: Translate any new headlines to Arabic
+        run: python3 scripts/translate-ar.py
+      - name: Rebuild with fresh translations
+        run: node build.mjs
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           SITE_URL: ${{ steps.pages.outputs.origin }}
