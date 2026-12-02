@@ -106,7 +106,7 @@ const adScript = () => {
   if (a.mode === 'monetag' && a.tag && a.zone) return `<script src="${esc(a.tag)}" data-zone="${esc(a.zone)}" async data-cfasync="false"></script>`;
   return '';
 };
-const NAV = [['/', 'Atlas', 'world', 'nav.atlas'], ['/day/', 'Day', 'world', 'nav.day'], ['/world/', 'World', 'world', 'nav.world'], ['/football/', 'Football', 'football', 'nav.football'], ['/markets/', 'Markets', 'markets', 'nav.markets'], ['/crashes/', 'Crashes', 'crashes', 'nav.crashes'], ['/crypto/', 'Crypto', 'crypto', 'nav.crypto'], ['/countries/', 'Countries', 'general', 'nav.countries'], ['/learn/', 'Learn', 'general', 'nav.learn']];
+const NAV = [['/', 'Atlas', 'world', 'nav.atlas'], ['/day/', 'Day', 'world', 'nav.day'], ['/world/', 'World', 'world', 'nav.world'], ['/football/', 'Football', 'football', 'nav.football'], ['/markets/', 'Markets', 'markets', 'nav.markets'], ['/crashes/', 'Crashes', 'crashes', 'nav.crashes'], ['/crypto/', 'Crypto', 'crypto', 'nav.crypto'], ['/countries/', 'Countries', 'general', 'nav.countries'], ['/learn/', 'Learn', 'general', 'nav.learn'], ['/recipes/', 'Recipes', 'general', 'nav.recipes']];
 const LANGS = `<span class="langwrap" title="Language / اللغة"><select id="wwlang" class="lang" aria-label="Language"><option value="ar" title="العربية">AR</option><option value="en" selected title="English">EN</option><option value="fr" title="Français">FR</option><option value="es" title="Español">ES</option><option value="de" title="Deutsch">DE</option><option value="tr" title="Türkçe">TR</option><option value="ur" title="اردو">UR</option><option value="ru" title="Русский">RU</option></select></span>`;
 function ticker() {
   const it = tickerItems(M); if (!it.length) return '';
@@ -359,6 +359,11 @@ for (const f of ['style.css', 'app.js', 'map.js', 'extra.js', 'i18n.js']) fs.cop
 fs.mkdirSync(path.join(OUT, 'assets/vendor'), { recursive: true });
 fs.copyFileSync('node_modules/topojson-client/dist/topojson-client.min.js', path.join(OUT, 'assets/vendor/topojson-client.min.js'));
 fs.copyFileSync('node_modules/world-atlas/countries-50m.json', path.join(OUT, 'assets/world-50m.json'));
+// Recipes section (static, independent of the news pipeline)
+try {
+  (await import('./scripts/recipes-build.mjs')).buildRecipes({ OUT, BASE, SITE_URL, BUILDV, adScript, esc, H_, pages });
+} catch (e) { console.error('recipes build failed:', e.message); process.exit(1); }
+
 const urls = pages.filter(p => !p.endsWith('.html'));
 if (SITE_URL) fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(p => `<url><loc>${SITE_URL}${BASE}${p}</loc><lastmod>${last.toISOString().slice(0, 10)}</lastmod></url>`).join('')}</urlset>`);
 fs.writeFileSync(path.join(OUT, 'robots.txt'), process.env.ROBOTS_DISALLOW ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n${SITE_URL ? `Sitemap: ${SITE_URL}${BASE}/sitemap.xml\n` : ''}`);

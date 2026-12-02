@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Static, build-time generated world news map. No server. Rebuilt on a schedule.",
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node --max-old-space-size=4096 build.mjs"
   },
   "engines": {
     "node": ">=20"
