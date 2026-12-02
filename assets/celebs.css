@@ -19,3 +19,6 @@
 .cyear li a{color:var(--tx);text-decoration:none}
 .cyear li span{color:var(--mu);font-size:12.5px;margin-inline-start:6px}
 @media(max-width:520px){.cyear{columns:1}}
+.cmono{border-radius:14px}
+.clinks{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:8px}
+.clinks a{display:inline-block;border:1px solid var(--ln);border-radius:20px;padding:6px 14px;color:var(--world);text-decoration:none;font-size:14px}

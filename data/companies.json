@@ -1,0 +1,1830 @@
+{
+ "companies": [
+  {
+   "slug": "saudi-aramco",
+   "qid": "Q679322",
+   "group": "arab",
+   "name": {
+    "en": "Saudi Aramco",
+    "ar": "أرامكو السعودية"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Oil and gas",
+    "ar": "النفط والغاز"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "2222"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "Dhahran",
+    "ar": "الظهران"
+   },
+   "web": "https://www.aramco.com/"
+  },
+  {
+   "slug": "saudi-national-bank",
+   "qid": "Q1518238",
+   "group": "arab",
+   "name": {
+    "en": "Saudi National Bank",
+    "ar": "البنك الأهلي السعودي"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "1180"
+   ],
+   "founded": "1953",
+   "hq": {
+    "en": "Jeddah",
+    "ar": "جدة"
+   },
+   "web": "https://www.alahli.com/"
+  },
+  {
+   "slug": "al-rajhi-bank",
+   "qid": "Q1761176",
+   "group": "arab",
+   "name": {
+    "en": "Al Rajhi Bank",
+    "ar": "مصرف الراجحي"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "1120"
+   ],
+   "founded": "1957",
+   "hq": {
+    "en": "Riyadh",
+    "ar": "الرياض"
+   },
+   "web": "https://www.alrajhibank.com.sa/"
+  },
+  {
+   "slug": "ma-aden",
+   "qid": "Q6721006",
+   "group": "arab",
+   "name": {
+    "en": "Ma'aden",
+    "ar": "شركة التعدين العربية السعودية"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Mining",
+    "ar": "التعدين"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "1211"
+   ],
+   "founded": "1997",
+   "hq": {
+    "en": "Riyadh",
+    "ar": "الرياض"
+   },
+   "web": "https://www.maaden.com.sa/"
+  },
+  {
+   "slug": "telecom-egypt",
+   "qid": "Q1583794",
+   "group": "arab",
+   "name": {
+    "en": "Telecom Egypt",
+    "ar": "المصرية للاتصالات"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "sector": {
+    "en": "Telecommunications",
+    "ar": "الاتصالات"
+   },
+   "exch": {
+    "en": "Egyptian Exchange (EGX)",
+    "ar": "البورصة المصرية"
+   },
+   "tickers": [
+    "ETEL"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "Cairo",
+    "ar": "القاهرة"
+   },
+   "web": "https://te.eg/"
+  },
+  {
+   "slug": "talaat-moustafa-group",
+   "qid": "Q7678762",
+   "group": "arab",
+   "name": {
+    "en": "Talaat Moustafa Group",
+    "ar": "مجموعة طلعت مصطفى"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "sector": {
+    "en": "Real estate",
+    "ar": "العقارات"
+   },
+   "exch": {
+    "en": "Egyptian Exchange (EGX)",
+    "ar": "البورصة المصرية"
+   },
+   "tickers": [
+    "TMGH"
+   ],
+   "founded": "1975",
+   "hq": {
+    "en": "Giza",
+    "ar": "الجيزة"
+   },
+   "web": "http://talaatmoustafa.com/"
+  },
+  {
+   "slug": "emirates-nbd",
+   "qid": "Q5372575",
+   "group": "arab",
+   "name": {
+    "en": "Emirates NBD",
+    "ar": "بنك الإمارات دبي الوطني"
+   },
+   "country": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Dubai Financial Market (DFM)",
+    "ar": "سوق دبي المالي"
+   },
+   "tickers": [
+    "EMIRATESNBD"
+   ],
+   "founded": "2007",
+   "hq": {
+    "en": "Dubai",
+    "ar": "دبي"
+   },
+   "web": "http://www.emiratesnbd.com/"
+  },
+  {
+   "slug": "first-abu-dhabi-bank",
+   "qid": "Q29124183",
+   "group": "arab",
+   "name": {
+    "en": "First Abu Dhabi Bank",
+    "ar": "بنك أبو ظبي الأول"
+   },
+   "country": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Abu Dhabi Securities Exchange (ADX)",
+    "ar": "سوق أبوظبي للأوراق المالية"
+   },
+   "tickers": [
+    "FAB"
+   ],
+   "founded": "2017",
+   "hq": {
+    "en": "Abu Dhabi",
+    "ar": "أبو ظبي"
+   },
+   "web": "http://bankfortheuae.com/"
+  },
+  {
+   "slug": "ee-etisalat",
+   "qid": "Q543449",
+   "group": "arab",
+   "name": {
+    "en": "e& (Etisalat)",
+    "ar": "اتصالات"
+   },
+   "country": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+   },
+   "sector": {
+    "en": "Telecommunications",
+    "ar": "الاتصالات"
+   },
+   "exch": {
+    "en": "Abu Dhabi Securities Exchange (ADX)",
+    "ar": "سوق أبوظبي للأوراق المالية"
+   },
+   "tickers": [
+    "EAND"
+   ],
+   "founded": "1976",
+   "hq": {
+    "en": "Abu Dhabi",
+    "ar": "أبو ظبي"
+   },
+   "web": "https://www.eand.com/"
+  },
+  {
+   "slug": "emaar-properties",
+   "qid": "Q1153463",
+   "group": "arab",
+   "name": {
+    "en": "Emaar Properties",
+    "ar": "إعمار العقارية"
+   },
+   "country": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+   },
+   "sector": {
+    "en": "Real estate",
+    "ar": "العقارات"
+   },
+   "exch": {
+    "en": "Dubai Financial Market (DFM)",
+    "ar": "سوق دبي المالي"
+   },
+   "tickers": [
+    "EMAAR"
+   ],
+   "founded": "1997",
+   "hq": {
+    "en": "Dubai",
+    "ar": "دبي"
+   },
+   "web": "https://www.emaar.com/"
+  },
+  {
+   "slug": "qnb-group",
+   "qid": "Q1136759",
+   "group": "arab",
+   "name": {
+    "en": "QNB Group",
+    "ar": "بنك قطر الوطني"
+   },
+   "country": {
+    "en": "Qatar",
+    "ar": "قطر"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Qatar Stock Exchange (QSE)",
+    "ar": "بورصة قطر"
+   },
+   "tickers": [
+    "QNBK"
+   ],
+   "founded": "1964",
+   "hq": {
+    "en": "Doha",
+    "ar": "الدوحة"
+   },
+   "web": "http://www.qnb.com.qa/"
+  },
+  {
+   "slug": "ooredoo",
+   "qid": "Q919935",
+   "group": "arab",
+   "name": {
+    "en": "Ooredoo",
+    "ar": "أوريدو"
+   },
+   "country": {
+    "en": "Qatar",
+    "ar": "قطر"
+   },
+   "sector": {
+    "en": "Telecommunications",
+    "ar": "الاتصالات"
+   },
+   "exch": {
+    "en": "Qatar Stock Exchange (QSE)",
+    "ar": "بورصة قطر"
+   },
+   "tickers": [
+    "ORDS"
+   ],
+   "founded": "1987",
+   "hq": {
+    "en": "Doha",
+    "ar": "الدوحة"
+   },
+   "web": "https://www.ooredoosubscription.online/"
+  },
+  {
+   "slug": "almarai",
+   "qid": "Q3535226",
+   "group": "arab",
+   "name": {
+    "en": "Almarai",
+    "ar": "المراعي"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Food and dairy",
+    "ar": "الأغذية والألبان"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "2280"
+   ],
+   "founded": "1977",
+   "hq": {
+    "en": "Riyadh",
+    "ar": "الرياض"
+   },
+   "web": "https://www.almarai.com/"
+  },
+  {
+   "slug": "jarir-bookstore",
+   "qid": "Q6160243",
+   "group": "arab",
+   "name": {
+    "en": "Jarir Bookstore",
+    "ar": "مكتبة جرير"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Retail",
+    "ar": "التجزئة"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "4190"
+   ],
+   "founded": "1974",
+   "hq": null,
+   "web": "https://jarir.com/"
+  },
+  {
+   "slug": "mobily",
+   "qid": "Q6887331",
+   "group": "arab",
+   "name": {
+    "en": "Mobily",
+    "ar": "موبايلي"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Telecommunications",
+    "ar": "الاتصالات"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "7020"
+   ],
+   "founded": "2004",
+   "hq": null,
+   "web": "https://www.mobily.com.sa/"
+  },
+  {
+   "slug": "zain-group",
+   "qid": "Q144364",
+   "group": "arab",
+   "name": {
+    "en": "Zain Group",
+    "ar": "مجموعة زين"
+   },
+   "country": {
+    "en": "Kuwait",
+    "ar": "الكويت"
+   },
+   "sector": {
+    "en": "Telecommunications",
+    "ar": "الاتصالات"
+   },
+   "exch": {
+    "en": "Boursa Kuwait",
+    "ar": "بورصة الكويت"
+   },
+   "tickers": [
+    "ZAIN"
+   ],
+   "founded": "1983",
+   "hq": {
+    "en": "Kuwait City",
+    "ar": "مدينة الكويت"
+   },
+   "web": "https://zain.com/"
+  },
+  {
+   "slug": "kuwait-finance-house",
+   "qid": "Q2336459",
+   "group": "arab",
+   "name": {
+    "en": "Kuwait Finance House",
+    "ar": "بيت التمويل الكويتي"
+   },
+   "country": {
+    "en": "Kuwait",
+    "ar": "الكويت"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Boursa Kuwait",
+    "ar": "بورصة الكويت"
+   },
+   "tickers": [
+    "KFH"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "Kuwait City",
+    "ar": "مدينة الكويت"
+   },
+   "web": "http://www.kfh.com/"
+  },
+  {
+   "slug": "national-bank-of-kuwait",
+   "qid": "Q4045072",
+   "group": "arab",
+   "name": {
+    "en": "National Bank of Kuwait",
+    "ar": "بنك الكويت الوطني"
+   },
+   "country": {
+    "en": "Kuwait",
+    "ar": "الكويت"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Boursa Kuwait",
+    "ar": "بورصة الكويت"
+   },
+   "tickers": [
+    "NBK"
+   ],
+   "founded": "1952",
+   "hq": {
+    "en": "Kuwait City",
+    "ar": "مدينة الكويت"
+   },
+   "web": "https://nbk.com/"
+  },
+  {
+   "slug": "sabic",
+   "qid": "Q903219",
+   "group": "arab",
+   "name": {
+    "en": "SABIC",
+    "ar": "سابك"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Chemicals",
+    "ar": "الكيماويات"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "2010"
+   ],
+   "founded": "1976",
+   "hq": {
+    "en": "Riyadh",
+    "ar": "الرياض"
+   },
+   "web": "http://www.sabic.com/"
+  },
+  {
+   "slug": "stc-saudi-telecom-company",
+   "qid": "Q1535171",
+   "group": "arab",
+   "name": {
+    "en": "stc (Saudi Telecom Company)",
+    "ar": "إس تي سي السعودية"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Telecommunications",
+    "ar": "الاتصالات"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "7010"
+   ],
+   "founded": "1998",
+   "hq": {
+    "en": "Riyadh",
+    "ar": "الرياض"
+   },
+   "web": "https://www.stc.com.sa/"
+  },
+  {
+   "slug": "commercial-international-bank-cib",
+   "qid": "Q5152506",
+   "group": "arab",
+   "name": {
+    "en": "Commercial International Bank (CIB)",
+    "ar": "البنك التجاري الدولي"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Egyptian Exchange (EGX)",
+    "ar": "البورصة المصرية"
+   },
+   "tickers": [
+    "COMI"
+   ],
+   "founded": "1975",
+   "hq": {
+    "en": "Cairo",
+    "ar": "القاهرة"
+   },
+   "web": "https://www.cibeg.com/"
+  },
+  {
+   "slug": "elsewedy-electric",
+   "qid": "Q5367528",
+   "group": "arab",
+   "name": {
+    "en": "Elsewedy Electric",
+    "ar": "السويدي اليكتريك"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "sector": {
+    "en": "Electrical equipment and cables",
+    "ar": "المعدات والكابلات الكهربائية"
+   },
+   "exch": {
+    "en": "Egyptian Exchange (EGX)",
+    "ar": "البورصة المصرية"
+   },
+   "tickers": [
+    "SWDY"
+   ],
+   "founded": "1938",
+   "hq": {
+    "en": "Cairo",
+    "ar": "القاهرة"
+   },
+   "web": "https://ir.elsewedyelectric.com/ar/"
+  },
+  {
+   "slug": "edita-food-industries",
+   "qid": "Q106301298",
+   "group": "arab",
+   "name": {
+    "en": "Edita Food Industries",
+    "ar": "إديتا للصناعات الغذائية"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "sector": {
+    "en": "Packaged food",
+    "ar": "الأغذية المعبأة"
+   },
+   "exch": {
+    "en": "Egyptian Exchange (EGX)",
+    "ar": "البورصة المصرية"
+   },
+   "tickers": [
+    "EFID"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "6th of October City",
+    "ar": "مدينة السادس من أكتوبر"
+   },
+   "web": "https://edita.com.eg/"
+  },
+  {
+   "slug": "juhayna-food-industries",
+   "qid": "Q15229827",
+   "group": "arab",
+   "name": {
+    "en": "Juhayna Food Industries",
+    "ar": "جهينة للصناعات الغذائية"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "sector": {
+    "en": "Food and dairy",
+    "ar": "الأغذية والألبان"
+   },
+   "exch": {
+    "en": "Egyptian Exchange (EGX)",
+    "ar": "البورصة المصرية"
+   },
+   "tickers": [
+    "JUFO"
+   ],
+   "founded": "1983",
+   "hq": {
+    "en": "6th of October City",
+    "ar": "مدينة السادس من أكتوبر"
+   },
+   "web": "https://www.juhayna.com/"
+  },
+  {
+   "slug": "aldar-properties",
+   "qid": "Q4033689",
+   "group": "arab",
+   "name": {
+    "en": "Aldar Properties",
+    "ar": "شركة الدار العقارية"
+   },
+   "country": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+   },
+   "sector": {
+    "en": "Real estate",
+    "ar": "العقارات"
+   },
+   "exch": {
+    "en": "Abu Dhabi Securities Exchange (ADX)",
+    "ar": "سوق أبوظبي للأوراق المالية"
+   },
+   "tickers": [
+    "ALDAR"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "Abu Dhabi",
+    "ar": "أبو ظبي"
+   },
+   "web": "https://propertyforall.ae/"
+  },
+  {
+   "slug": "dubai-islamic-bank",
+   "qid": "Q5310570",
+   "group": "arab",
+   "name": {
+    "en": "Dubai Islamic Bank",
+    "ar": "بنك دبي الإسلامي"
+   },
+   "country": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Dubai Financial Market (DFM)",
+    "ar": "سوق دبي المالي"
+   },
+   "tickers": [
+    "DIB"
+   ],
+   "founded": "1975",
+   "hq": {
+    "en": "Dubai",
+    "ar": "دبي"
+   },
+   "web": "https://www.dib.ae/"
+  },
+  {
+   "slug": "savola-group",
+   "qid": "Q7762363",
+   "group": "arab",
+   "name": {
+    "en": "Savola Group",
+    "ar": "مجموعة صافولا"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Food and retail",
+    "ar": "الأغذية والتجزئة"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "2050"
+   ],
+   "founded": "1979",
+   "hq": {
+    "en": "Jeddah",
+    "ar": "جدة"
+   },
+   "web": "http://www.savola.com/"
+  },
+  {
+   "slug": "abu-dhabi-islamic-bank",
+   "qid": "Q4670141",
+   "group": "arab",
+   "name": {
+    "en": "Abu Dhabi Islamic Bank",
+    "ar": "مصرف أبو ظبي الإسلامي"
+   },
+   "country": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Abu Dhabi Securities Exchange (ADX)",
+    "ar": "سوق أبوظبي للأوراق المالية"
+   },
+   "tickers": [
+    "ADIB"
+   ],
+   "founded": "1997",
+   "hq": {
+    "en": "Abu Dhabi",
+    "ar": "أبو ظبي"
+   },
+   "web": "http://www.adib.com/ar/"
+  },
+  {
+   "slug": "alinma-bank",
+   "qid": "Q4120111",
+   "group": "arab",
+   "name": {
+    "en": "Alinma Bank",
+    "ar": "مصرف الإنماء"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Saudi Exchange (Tadawul)",
+    "ar": "السوق المالية السعودية (تداول)"
+   },
+   "tickers": [
+    "1150"
+   ],
+   "founded": "2006",
+   "hq": {
+    "en": "Riyadh",
+    "ar": "الرياض"
+   },
+   "web": "https://alinma.com/"
+  },
+  {
+   "slug": "arab-potash",
+   "qid": "Q4783232",
+   "group": "arab",
+   "name": {
+    "en": "Arab Potash",
+    "ar": "البوتاس العربية"
+   },
+   "country": {
+    "en": "Jordan",
+    "ar": "الأردن"
+   },
+   "sector": {
+    "en": "Mining and fertilizers",
+    "ar": "التعدين والأسمدة"
+   },
+   "exch": {
+    "en": "Amman Stock Exchange (ASE)",
+    "ar": "بورصة عمّان"
+   },
+   "tickers": [
+    "ARPT"
+   ],
+   "founded": "1956",
+   "hq": {
+    "en": "Amman",
+    "ar": "عَمَّان"
+   },
+   "web": "http://www.arabpotash.com/"
+  },
+  {
+   "slug": "qatar-islamic-bank",
+   "qid": "Q18346281",
+   "group": "arab",
+   "name": {
+    "en": "Qatar Islamic Bank",
+    "ar": "مصرف قطر الإسلامي"
+   },
+   "country": {
+    "en": "Qatar",
+    "ar": "قطر"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "Qatar Stock Exchange (QSE)",
+    "ar": "بورصة قطر"
+   },
+   "tickers": [
+    "QIBK"
+   ],
+   "founded": "1982",
+   "hq": {
+    "en": "Doha",
+    "ar": "الدوحة"
+   },
+   "web": "http://www.qib.com.qa/"
+  },
+  {
+   "slug": "apple",
+   "qid": "Q312",
+   "group": "world",
+   "name": {
+    "en": "Apple",
+    "ar": "أبل"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Technology",
+    "ar": "التكنولوجيا"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "AAPL"
+   ],
+   "founded": "1976",
+   "hq": {
+    "en": "Cupertino",
+    "ar": "كوبيرتينو"
+   },
+   "web": "https://apple.com/at/"
+  },
+  {
+   "slug": "microsoft",
+   "qid": "Q2283",
+   "group": "world",
+   "name": {
+    "en": "Microsoft",
+    "ar": "مايكروسوفت"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Technology",
+    "ar": "التكنولوجيا"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "MSFT"
+   ],
+   "founded": "1975",
+   "hq": {
+    "en": "Redmond",
+    "ar": "ريدموند"
+   },
+   "web": "https://www.microsoft.com/"
+  },
+  {
+   "slug": "alphabet",
+   "qid": "Q20800404",
+   "group": "world",
+   "name": {
+    "en": "Alphabet",
+    "ar": "ألفابت"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Technology",
+    "ar": "التكنولوجيا"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "GOOGL",
+    "GOOG"
+   ],
+   "founded": "2015",
+   "hq": {
+    "en": "Mountain View",
+    "ar": "ماونتن فيو"
+   },
+   "web": "https://abc.xyz/"
+  },
+  {
+   "slug": "amazon",
+   "qid": "Q3884",
+   "group": "world",
+   "name": {
+    "en": "Amazon",
+    "ar": "أمازون"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "E-commerce and cloud",
+    "ar": "التجارة الإلكترونية والحوسبة السحابية"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "AMZN"
+   ],
+   "founded": "1994",
+   "hq": {
+    "en": "Seattle",
+    "ar": "سياتل"
+   },
+   "web": "https://www.amazon.it/"
+  },
+  {
+   "slug": "tesla",
+   "qid": "Q478214",
+   "group": "world",
+   "name": {
+    "en": "Tesla",
+    "ar": "تسلا موتورز"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Electric vehicles and energy",
+    "ar": "السيارات الكهربائية والطاقة"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "TSLA"
+   ],
+   "founded": "2003",
+   "hq": {
+    "en": "Palo Alto",
+    "ar": "بالو ألتو"
+   },
+   "web": "https://www.tesla.com/"
+  },
+  {
+   "slug": "meta-platforms",
+   "qid": "Q380",
+   "group": "world",
+   "name": {
+    "en": "Meta Platforms",
+    "ar": "ميتا بلاتفورمز"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Technology",
+    "ar": "التكنولوجيا"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "META"
+   ],
+   "founded": "2004",
+   "hq": {
+    "en": "Menlo Park",
+    "ar": "مينلو بارك"
+   },
+   "web": "https://www.meta.com/"
+  },
+  {
+   "slug": "nvidia",
+   "qid": "Q182477",
+   "group": "world",
+   "name": {
+    "en": "Nvidia",
+    "ar": "إنفيديا"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Semiconductors",
+    "ar": "أشباه الموصلات"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "NVDA"
+   ],
+   "founded": "1993",
+   "hq": {
+    "en": "Santa Clara",
+    "ar": "سانتا كلارا"
+   },
+   "web": "https://www.nvidia.com/"
+  },
+  {
+   "slug": "berkshire-hathaway",
+   "qid": "Q217583",
+   "group": "world",
+   "name": {
+    "en": "Berkshire Hathaway",
+    "ar": "بيركشير هاثاواي"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Conglomerate and insurance",
+    "ar": "التكتلات والتأمين"
+   },
+   "exch": {
+    "en": "New York Stock Exchange (NYSE)",
+    "ar": "بورصة نيويورك"
+   },
+   "tickers": [
+    "BRK.A",
+    "BRK.B"
+   ],
+   "founded": "1955",
+   "hq": {
+    "en": "Omaha",
+    "ar": "أوماها"
+   },
+   "web": "https://www.berkshirehathaway.com/"
+  },
+  {
+   "slug": "walmart",
+   "qid": "Q483551",
+   "group": "world",
+   "name": {
+    "en": "Walmart",
+    "ar": "وول مارت"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Retail",
+    "ar": "التجزئة"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "WMT"
+   ],
+   "founded": "1962",
+   "hq": {
+    "en": "Bentonville",
+    "ar": "بنتونفيل"
+   },
+   "web": "https://www.walmart.com/"
+  },
+  {
+   "slug": "jpmorgan-chase",
+   "qid": "Q192314",
+   "group": "world",
+   "name": {
+    "en": "JPMorgan Chase",
+    "ar": "جي بي مورغان تشيس"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Banking",
+    "ar": "البنوك"
+   },
+   "exch": {
+    "en": "New York Stock Exchange (NYSE)",
+    "ar": "بورصة نيويورك"
+   },
+   "tickers": [
+    "JPM"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "New York City",
+    "ar": "نيويورك"
+   },
+   "web": "https://www.jpmorganchase.com/"
+  },
+  {
+   "slug": "visa",
+   "qid": "Q328840",
+   "group": "world",
+   "name": {
+    "en": "Visa",
+    "ar": "فيزا"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Payments",
+    "ar": "المدفوعات"
+   },
+   "exch": {
+    "en": "New York Stock Exchange (NYSE)",
+    "ar": "بورصة نيويورك"
+   },
+   "tickers": [
+    "V"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "San Francisco",
+    "ar": "سان فرانسيسكو"
+   },
+   "web": "https://corporate.visa.com/"
+  },
+  {
+   "slug": "coca-cola",
+   "qid": "Q3295867",
+   "group": "world",
+   "name": {
+    "en": "Coca-Cola",
+    "ar": "شركة كوكا كولا"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Beverages",
+    "ar": "المشروبات"
+   },
+   "exch": {
+    "en": "New York Stock Exchange (NYSE)",
+    "ar": "بورصة نيويورك"
+   },
+   "tickers": [
+    "KO"
+   ],
+   "founded": "1892",
+   "hq": {
+    "en": "Atlanta",
+    "ar": "أتلانتا"
+   },
+   "web": "https://www.coca-colacompany.com/"
+  },
+  {
+   "slug": "pepsico",
+   "qid": "Q334800",
+   "group": "world",
+   "name": {
+    "en": "PepsiCo",
+    "ar": "بيبسيكو"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Beverages and snacks",
+    "ar": "المشروبات والوجبات الخفيفة"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "PEP"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "Purchase",
+    "ar": "بيرشيس"
+   },
+   "web": "https://www.pepsico.com/"
+  },
+  {
+   "slug": "mcdonald-s",
+   "qid": "Q38076",
+   "group": "world",
+   "name": {
+    "en": "McDonald's",
+    "ar": "ماكدونالدز"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Restaurants",
+    "ar": "المطاعم"
+   },
+   "exch": {
+    "en": "New York Stock Exchange (NYSE)",
+    "ar": "بورصة نيويورك"
+   },
+   "tickers": [
+    "MCD"
+   ],
+   "founded": "1940",
+   "hq": {
+    "en": "Chicago",
+    "ar": "شيكاغو"
+   },
+   "web": "https://www.mcdonalds.com/"
+  },
+  {
+   "slug": "nike",
+   "qid": "Q483915",
+   "group": "world",
+   "name": {
+    "en": "Nike",
+    "ar": "نايكي"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Sportswear",
+    "ar": "الملابس الرياضية"
+   },
+   "exch": {
+    "en": "New York Stock Exchange (NYSE)",
+    "ar": "بورصة نيويورك"
+   },
+   "tickers": [
+    "NKE"
+   ],
+   "founded": "1964",
+   "hq": {
+    "en": "Beaverton",
+    "ar": "بيفيرتون"
+   },
+   "web": "https://www.nike.com/"
+  },
+  {
+   "slug": "toyota",
+   "qid": "Q53268",
+   "group": "world",
+   "name": {
+    "en": "Toyota",
+    "ar": "تويوتا"
+   },
+   "country": {
+    "en": "Japan",
+    "ar": "اليابان"
+   },
+   "sector": {
+    "en": "Automotive",
+    "ar": "السيارات"
+   },
+   "exch": {
+    "en": "Tokyo Stock Exchange",
+    "ar": "بورصة طوكيو"
+   },
+   "tickers": [
+    "7203"
+   ],
+   "founded": "1937",
+   "hq": {
+    "en": "Toyota",
+    "ar": "تويوتا"
+   },
+   "web": "https://global.toyota/en/"
+  },
+  {
+   "slug": "samsung-electronics",
+   "qid": "Q20718",
+   "group": "world",
+   "name": {
+    "en": "Samsung Electronics",
+    "ar": "إلكترونيات سامسونج"
+   },
+   "country": {
+    "en": "South Korea",
+    "ar": "كوريا الجنوبية"
+   },
+   "sector": {
+    "en": "Electronics",
+    "ar": "الإلكترونيات"
+   },
+   "exch": {
+    "en": "Korea Exchange",
+    "ar": "بورصة كوريا"
+   },
+   "tickers": [
+    "005930"
+   ],
+   "founded": "1969",
+   "hq": {
+    "en": "Suwon",
+    "ar": "سوون"
+   },
+   "web": "https://samsung.com/"
+  },
+  {
+   "slug": "nestle",
+   "qid": "Q160746",
+   "group": "world",
+   "name": {
+    "en": "Nestlé",
+    "ar": "نستله"
+   },
+   "country": {
+    "en": "Switzerland",
+    "ar": "سويسرا"
+   },
+   "sector": {
+    "en": "Food and beverages",
+    "ar": "الأغذية والمشروبات"
+   },
+   "exch": {
+    "en": "SIX Swiss Exchange",
+    "ar": "بورصة سويسرا"
+   },
+   "tickers": [
+    "NESN"
+   ],
+   "founded": "1866",
+   "hq": {
+    "en": "Vevey",
+    "ar": "فيفي"
+   },
+   "web": "https://www.nestle.com/"
+  },
+  {
+   "slug": "lvmh",
+   "qid": "Q504998",
+   "group": "world",
+   "name": {
+    "en": "LVMH",
+    "ar": "إل في إم إتش - مويت هنسي لوي فيتون"
+   },
+   "country": {
+    "en": "France",
+    "ar": "فرنسا"
+   },
+   "sector": {
+    "en": "Luxury goods",
+    "ar": "السلع الفاخرة"
+   },
+   "exch": {
+    "en": "Euronext Paris",
+    "ar": "يورونكست باريس"
+   },
+   "tickers": [
+    "MC"
+   ],
+   "founded": "1987",
+   "hq": {
+    "en": "Paris",
+    "ar": "باريس"
+   },
+   "web": "https://www.lvmh.com/"
+  },
+  {
+   "slug": "shell",
+   "qid": "Q154950",
+   "group": "world",
+   "name": {
+    "en": "Shell",
+    "ar": "شل"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ar": "المملكة المتحدة"
+   },
+   "sector": {
+    "en": "Oil and gas",
+    "ar": "النفط والغاز"
+   },
+   "exch": {
+    "en": "London Stock Exchange",
+    "ar": "بورصة لندن"
+   },
+   "tickers": [
+    "SHEL"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "London",
+    "ar": "لندن"
+   },
+   "web": "https://www.shell.com/"
+  },
+  {
+   "slug": "exxonmobil",
+   "qid": "Q156238",
+   "group": "world",
+   "name": {
+    "en": "ExxonMobil",
+    "ar": "إكسون موبيل"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Oil and gas",
+    "ar": "النفط والغاز"
+   },
+   "exch": {
+    "en": "New York Stock Exchange (NYSE)",
+    "ar": "بورصة نيويورك"
+   },
+   "tickers": [
+    "XOM"
+   ],
+   "founded": null,
+   "hq": {
+    "en": "Spring",
+    "ar": "سبرينغ"
+   },
+   "web": "https://www.exxonmobil.com/"
+  },
+  {
+   "slug": "netflix",
+   "qid": "Q116452644",
+   "group": "world",
+   "name": {
+    "en": "Netflix",
+    "ar": "شركة نتفليكس"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Streaming media",
+    "ar": "البث والإعلام"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "NFLX"
+   ],
+   "founded": "1997",
+   "hq": {
+    "en": "Los Gatos",
+    "ar": "لوس غاتوس"
+   },
+   "web": "https://ir.netflix.net/"
+  },
+  {
+   "slug": "the-walt-disney-company",
+   "qid": "Q7414",
+   "group": "world",
+   "name": {
+    "en": "The Walt Disney Company",
+    "ar": "شركة والت ديزني"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Media and entertainment",
+    "ar": "الإعلام والترفيه"
+   },
+   "exch": {
+    "en": "New York Stock Exchange (NYSE)",
+    "ar": "بورصة نيويورك"
+   },
+   "tickers": [
+    "DIS"
+   ],
+   "founded": "1923",
+   "hq": {
+    "en": "Burbank",
+    "ar": "بربانك"
+   },
+   "web": "https://thewaltdisneycompany.com/"
+  },
+  {
+   "slug": "intel",
+   "qid": "Q248",
+   "group": "world",
+   "name": {
+    "en": "Intel",
+    "ar": "إنتل"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Semiconductors",
+    "ar": "أشباه الموصلات"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "INTC"
+   ],
+   "founded": "1968",
+   "hq": {
+    "en": "Santa Clara",
+    "ar": "سانتا كلارا"
+   },
+   "web": "https://www.intel.com/"
+  },
+  {
+   "slug": "adidas",
+   "qid": "Q3895",
+   "group": "world",
+   "name": {
+    "en": "Adidas",
+    "ar": "أديداس"
+   },
+   "country": {
+    "en": "Germany",
+    "ar": "ألمانيا"
+   },
+   "sector": {
+    "en": "Sportswear",
+    "ar": "الملابس الرياضية"
+   },
+   "exch": {
+    "en": "Xetra (Frankfurt)",
+    "ar": "إكسترا (فرانكفورت)"
+   },
+   "tickers": [
+    "ADS"
+   ],
+   "founded": "1924",
+   "hq": {
+    "en": "Herzogenaurach",
+    "ar": "هرتسوغن آوراخ"
+   },
+   "web": "https://www.adidas.com/"
+  },
+  {
+   "slug": "volkswagen-group",
+   "qid": "Q156578",
+   "group": "world",
+   "name": {
+    "en": "Volkswagen Group",
+    "ar": "مجموعة فولكسفاغن"
+   },
+   "country": {
+    "en": "Germany",
+    "ar": "ألمانيا"
+   },
+   "sector": {
+    "en": "Automotive",
+    "ar": "السيارات"
+   },
+   "exch": {
+    "en": "Xetra (Frankfurt)",
+    "ar": "إكسترا (فرانكفورت)"
+   },
+   "tickers": [
+    "VOW3"
+   ],
+   "founded": "1937",
+   "hq": {
+    "en": "Wolfsburg",
+    "ar": "فولفسبورغ"
+   },
+   "web": "https://www.volkswagenag.com/"
+  },
+  {
+   "slug": "sony-group",
+   "qid": "Q41187",
+   "group": "world",
+   "name": {
+    "en": "Sony Group",
+    "ar": "سوني"
+   },
+   "country": {
+    "en": "Japan",
+    "ar": "اليابان"
+   },
+   "sector": {
+    "en": "Electronics and entertainment",
+    "ar": "الإلكترونيات والترفيه"
+   },
+   "exch": {
+    "en": "Tokyo Stock Exchange",
+    "ar": "بورصة طوكيو"
+   },
+   "tickers": [
+    "6758"
+   ],
+   "founded": "1946",
+   "hq": {
+    "en": "Minato",
+    "ar": "ميناتو"
+   },
+   "web": "https://www.sony.com/en/"
+  },
+  {
+   "slug": "unilever",
+   "qid": "Q157062",
+   "group": "world",
+   "name": {
+    "en": "Unilever",
+    "ar": "يونيليفر"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ar": "المملكة المتحدة"
+   },
+   "sector": {
+    "en": "Consumer goods",
+    "ar": "السلع الاستهلاكية"
+   },
+   "exch": {
+    "en": "London Stock Exchange",
+    "ar": "بورصة لندن"
+   },
+   "tickers": [
+    "ULVR"
+   ],
+   "founded": "1929",
+   "hq": {
+    "en": "London",
+    "ar": "لندن"
+   },
+   "web": "https://unilever.com/"
+  },
+  {
+   "slug": "boeing",
+   "qid": "Q66",
+   "group": "world",
+   "name": {
+    "en": "Boeing",
+    "ar": "بوينغ"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Aerospace and defense",
+    "ar": "الطيران والدفاع"
+   },
+   "exch": {
+    "en": "New York Stock Exchange (NYSE)",
+    "ar": "بورصة نيويورك"
+   },
+   "tickers": [
+    "BA"
+   ],
+   "founded": "1916",
+   "hq": {
+    "en": "Seattle",
+    "ar": "سياتل"
+   },
+   "web": "https://boeing.com/"
+  },
+  {
+   "slug": "starbucks",
+   "qid": "Q37158",
+   "group": "world",
+   "name": {
+    "en": "Starbucks",
+    "ar": "ستاربكس"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "sector": {
+    "en": "Coffee and retail",
+    "ar": "القهوة والتجزئة"
+   },
+   "exch": {
+    "en": "Nasdaq",
+    "ar": "ناسداك"
+   },
+   "tickers": [
+    "SBUX"
+   ],
+   "founded": "1971",
+   "hq": {
+    "en": "Seattle",
+    "ar": "سياتل"
+   },
+   "web": "https://www.starbucks.com/"
+  }
+ ]
+}
