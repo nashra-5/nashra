@@ -344,7 +344,7 @@ page({ path: '/404.html', title: `Page not found | ${cfg.name}`, desc: 'Not foun
 for (const s of all) {
   if (!RENDERED.has(s.title)) continue;
   const tg = top(s);
-  const srcs = (s.srcs && s.srcs.length ? s.srcs : [{ dom: s.dom, url: s.url }]);
+  const srcs = (s.srcs && s.srcs.length ? s.srcs : [{ dom: s.dom, url: s.url }]).filter(x => /^https?:\/\//i.test(x.url || ''));
   page({
     path: `/story/${s.slug}/`,
     title: `${trunc(s.title, 90)} | ${cfg.name}`,

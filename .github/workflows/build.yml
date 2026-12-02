@@ -25,7 +25,7 @@ jobs:
           python-version: '3.11'
       - name: Install Argos Translate (Arabic headlines)
         run: |
-          pip install argostranslate
+          pip install "argostranslate==1.11.0"
           python3 - <<'PY'
           from argostranslate import package
           p=[p for p in package.get_available_packages() if p.from_code=='en' and p.to_code=='ar'][0]
@@ -34,7 +34,7 @@ jobs:
           PY
       - id: pages
         uses: actions/configure-pages@v6
-      - run: npm install --omit=dev --no-audit --no-fund
+      - run: npm ci --omit=dev --no-audit --no-fund
       - run: node build.mjs
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
