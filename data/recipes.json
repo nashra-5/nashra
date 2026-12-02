@@ -3599,6 +3599,1149 @@
      "Boiled chicken should not sit on the counter for hours: shred and refrigerate or use right away."
     ]
    }
+  },
+  {
+   "slug": "roz-meammar",
+   "cat": "main",
+   "time": 70,
+   "servings": 6,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "أرز معمر",
+    "desc": "أرز الفرن الريفي باللبن والقشطة والسمنة: بيطلع بوش ذهبي مقرمش وقلب كريمي، نجم السفر في الأرياف والعزومات.",
+    "ing": [
+     "2 كوب أرز مصري",
+     "4 أكواب لبن",
+     "كوب قشطة (أو نص كوب سمنة)",
+     "ملعقة كبيرة سمنة",
+     "ملح",
+     "رشة سكر (اختياري)"
+    ],
+    "steps": [
+     "سخني الفرن على 200 درجة.",
+     "حطي الأرز في طاجن فخار أو صينية، وضيفي اللبن والملح وقطعة السمنة.",
+     "ادخليه الفرن 20 دقيقة لحد ما الأرز يمتص أغلب اللبن.",
+     "افردي القشطة على الوش وارجعيه الفرن.",
+     "سيبيه 30-40 دقيقة لحد ما الوش يبقى ذهبي غامق ومقرمش.",
+     "قدميه سخن مع فراخ أو حمام أو لوحده."
+    ],
+    "notes": [
+     "الطاجن الفخار بيطلع من الفرن سخن جدًا وبيفضل سخن: حطيه على قاعدة خشب أو معدن مش على الرخامة مباشرة.",
+     "اللبن في الفرن بينزل فور لو الصينية مليانة للآخر: سيبي 3 سم فاضلين فوق."
+    ]
+   },
+   "en": {
+    "name": "Roz Meammar (Baked Rice)",
+    "desc": "Rural oven-baked rice with milk, cream and ghee: a golden crispy top over a creamy heart, the star of village feasts.",
+    "ing": [
+     "2 cups Egyptian rice",
+     "4 cups milk",
+     "1 cup cream (or 1/2 cup ghee)",
+     "1 tbsp ghee",
+     "Salt",
+     "Pinch of sugar (optional)"
+    ],
+    "steps": [
+     "Heat the oven to 200°C.",
+     "Put the rice in a clay tajine or baking dish with the milk, salt and ghee.",
+     "Bake 20 minutes until the rice absorbs most of the milk.",
+     "Spread the cream on top and return to the oven.",
+     "Bake 30-40 more minutes until the top is deep golden and crisp.",
+     "Serve hot with chicken, pigeon, or on its own."
+    ],
+    "notes": [
+     "A clay tajine comes out extremely hot and stays hot: rest it on wood or metal, never directly on a counter.",
+     "Milk boils over in the oven if the dish is full to the brim: leave 3 cm at the top."
+    ]
+   }
+  },
+  {
+   "slug": "kebda-mokarrara",
+   "cat": "street",
+   "time": 30,
+   "servings": 3,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "كبدة مقرمرة",
+    "desc": "شرايح الكبدة المتبلة والمتدقعة في الدقيق والمقلية في زيت غزير لحد ما تقرمش من بره، بتتاكل بالعيش البلدي والدقة.",
+    "ing": [
+     "نصف كيلو كبدة شرايح",
+     "كوب دقيق",
+     "ملعقة كبيرة خل",
+     "2 فص ثوم مهروس",
+     "ملح وكمون وشطة",
+     "زيت غزير للقلي"
+    ],
+    "steps": [
+     "تبلي الكبدة بالخل والثوم والملح والكمون والشطة 15 دقيقة.",
+     "غطسي كل شريحة في الدقيق من الوشين.",
+     "اقليها في زيت سخن غزير 3-4 دقايق لحد ما تقرمش وتستوي.",
+     "طلعيها على ورق مطبخ ورشي ملح.",
+     "قدميها في عيش بلدي مع طحينة ودقة."
+    ],
+    "notes": [
+     "الكبدة لازم تستوي تمامًا من جوه: الشريحة تبقى بنية مش حمرا لما تقطعيها.",
+     "الزيت الغزير السخن خطره كبير: طاسة عميقة ثابتة ومقبض بعيد عن حرف البوتاجاز."
+    ]
+   },
+   "en": {
+    "name": "Crispy Fried Liver",
+    "desc": "Marinated liver slices dredged in flour and deep-fried until crisp outside, eaten in baladi bread with tahini and duqqa.",
+    "ing": [
+     "500 g sliced liver",
+     "1 cup flour",
+     "1 tbsp vinegar",
+     "2 crushed garlic cloves",
+     "Salt, cumin and chili",
+     "Plenty of oil for frying"
+    ],
+    "steps": [
+     "Marinate the liver with vinegar, garlic, salt, cumin and chili for 15 minutes.",
+     "Dredge each slice in flour on both sides.",
+     "Deep-fry in hot oil 3-4 minutes until crisp and cooked through.",
+     "Drain on kitchen paper and sprinkle salt.",
+     "Serve in baladi bread with tahini and duqqa."
+    ],
+    "notes": [
+     "Liver must be cooked through inside: brown, not red, when you cut a slice.",
+     "Deep hot oil is dangerous: use a stable deep pan with the handle turned inward."
+    ]
+   }
+  },
+  {
+   "slug": "mesaqa3a",
+   "cat": "main",
+   "time": 60,
+   "servings": 6,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "مسقعة",
+    "desc": "طبقات الباذنجان المقلي مع صلصة الطماطم بالثوم والفلفل، أكلة بيتية صيفية بتتحلى لو ضفلها لحمة مفرومة أو سادا.",
+    "ing": [
+     "3 باذنجانات كبار",
+     "2 فلفل أخضر",
+     "2 كوب طماطم مهروسة",
+     "5 فصوص ثوم",
+     "بصلة",
+     "ربع كيلو لحمة مفرومة (اختياري)",
+     "زيت وملح وكمون"
+    ],
+    "steps": [
+     "قطعي الباذنجان دواير وملحيه وسيبيه 20 دقيقة يطلع ميته، وبعدين نشفيه.",
+     "اقليه في زيت سخن لحد ما يتحمر من الوشين (أو ادهنيه وادخليه الفرن لنسخة أخف).",
+     "شوحي البصل والثوم، ضيفي اللحمة لو هتستخدميها لحد ما تتحمر.",
+     "ضيفي الطماطم والفلفل والملح والكمون وسيبي الصلصة تتقل 15 دقيقة.",
+     "رصي الباذنجان في الصينية مع الصلصة بين الطبقات.",
+     "ادخليها فرن 180 درجة 20 دقيقة وقدميها مع أرز أو عيش."
+    ],
+    "notes": [
+     "الباذنجان بيمتص زيت كتير: تمليحه قبل القلي بيقلل ده وبيشيل المرارة.",
+     "قلبي طاسة الزيت بحذر: الباذنجان المبلول بيفور الزيت."
+    ]
+   },
+   "en": {
+    "name": "Moussaka Misr (Egyptian Mesaqa'a)",
+    "desc": "Layers of fried eggplant with garlic tomato sauce and peppers; a summer homestyle dish, with or without minced meat.",
+    "ing": [
+     "3 large eggplants",
+     "2 green peppers",
+     "2 cups crushed tomatoes",
+     "5 garlic cloves",
+     "1 onion",
+     "250 g minced meat (optional)",
+     "Oil, salt and cumin"
+    ],
+    "steps": [
+     "Slice the eggplant into rounds, salt and rest 20 minutes to release its water, then pat dry.",
+     "Fry in hot oil until golden on both sides (or brush with oil and oven-roast for a lighter version).",
+     "Sauté onion and garlic; add the meat if using and brown it.",
+     "Add tomatoes, peppers, salt and cumin; simmer the sauce 15 minutes.",
+     "Layer eggplant and sauce in a baking dish.",
+     "Bake at 180°C for 20 minutes; serve with rice or bread."
+    ],
+    "notes": [
+     "Eggplant absorbs a lot of oil: salting it first reduces that and removes bitterness.",
+     "Handle the frying pan carefully: wet eggplant makes oil splatter."
+    ]
+   }
+  },
+  {
+   "slug": "roz-bil-khalta",
+   "cat": "main",
+   "time": 45,
+   "servings": 4,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "أرز بالخلطة",
+    "desc": "أرز الأفراح: أرز أبيض عليه خلطة الكبد والقوانص المحمرة في السمنة بالزبيب واللوز، سيد الأكلات في المناسبات.",
+    "ing": [
+     "2 كوب أرز",
+     "نصف كيلو كبد وقوانص",
+     "نصف كوب زبيب",
+     "نصف كوب لوز مقلي",
+     "2 ملعقة كبيرة سمنة",
+     "ملح وفلفل أسود وجوزة"
+    ],
+    "steps": [
+     "اسلقي القوانص 20 دقيقة، وبعدين قطعيها مع الكبدة مكعبات صغيرة.",
+     "حمريها في السمنة مع الفلفل الأسود وجوزة الطيب.",
+     "ضيفي الزبيب واللوز وقلبي دقيقتين.",
+     "اطبخي الأرز الأبيض بالسمنة.",
+     "قدمي الأرز وفوقه الخلطة سخنة."
+    ],
+    "notes": [
+     "القوانص محتاجة سلق كويس قبل التحمير عشان تبقى طرية.",
+     "الكبدة بتستوي بسرعة: ضيفيها آخر حاجة عشان متنشفش."
+    ]
+   },
+   "en": {
+    "name": "Festive Rice with Giblets",
+    "desc": "Celebration rice: white rice topped with giblets browned in ghee with raisins and almonds; the dish of special occasions.",
+    "ing": [
+     "2 cups rice",
+     "500 g giblets (liver, gizzards)",
+     "1/2 cup raisins",
+     "1/2 cup fried almonds",
+     "2 tbsp ghee",
+     "Salt, black pepper and nutmeg"
+    ],
+    "steps": [
+     "Boil the gizzards 20 minutes, then dice them with the liver.",
+     "Brown in ghee with black pepper and nutmeg.",
+     "Add raisins and almonds; stir 2 minutes.",
+     "Cook the white rice with ghee.",
+     "Serve the rice topped with the hot giblet mix."
+    ],
+    "notes": [
+     "Gizzards need proper boiling before browning to become tender.",
+     "Liver cooks fast: add it last so it doesn't dry out."
+    ]
+   }
+  },
+  {
+   "slug": "shorbat-ads",
+   "cat": "app",
+   "time": 45,
+   "servings": 6,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "شوربة عدس",
+    "desc": "شوربة الشتاء الأولى: عدس أصفر مع بصل وجزر وبطاطس، بتتضرب ناعمة وتتقدم بلمون وعيش محمص وكمون.",
+    "ing": [
+     "2 كوب عدس أصفر",
+     "بصلة وجزرة وثمرة بطاطس",
+     "ملعقة صغيرة كمون",
+     "ملح",
+     "2 ملعقة كبيرة زيت أو سمنة",
+     "لمون وعيش محمص للتقديم"
+    ],
+    "steps": [
+     "اغسلي العدس كويس.",
+     "شوحي البصل والجزر والبطاطس في الزيت 5 دقايق.",
+     "ضيفي العدس و6 أكواب ماء وملح واسلقي 30 دقيقة لحد ما كل حاجة تلين.",
+     "اضربيها في الخلاط لحد ما تبقى ناعمة تمامًا.",
+     "رجعيها على النار وظبطي القوام بماء، وضيفي الكمون.",
+     "قدميها مع لمون وعيش محمص مقرمش."
+    ],
+    "notes": [
+     "الخليط سخن جدًا عند الضرب في الخلاط: املي نص الخلاط بس وغطيه بفوطة فوق الغطاء.",
+     "الشوربة بتتقل لما تبرد: سخنيها بشوية ماء وقلبيها كويس."
+    ]
+   },
+   "en": {
+    "name": "Lentil Soup",
+    "desc": "Winter's first soup: yellow lentils with onion, carrot and potato, blended silky and served with lemon, toasted bread and cumin.",
+    "ing": [
+     "2 cups yellow lentils",
+     "1 onion, 1 carrot, 1 potato",
+     "1 tsp cumin",
+     "Salt",
+     "2 tbsp oil or ghee",
+     "Lemon and toasted bread for serving"
+    ],
+    "steps": [
+     "Wash the lentils well.",
+     "Sauté onion, carrot and potato in oil for 5 minutes.",
+     "Add lentils, 6 cups water and salt; boil 30 minutes until everything is soft.",
+     "Blend until completely smooth.",
+     "Return to heat, adjust thickness with water, add cumin.",
+     "Serve with lemon and crispy toasted bread."
+    ],
+    "notes": [
+     "The mixture is very hot when blending: fill the blender only halfway and cover the lid with a towel.",
+     "The soup thickens as it cools: reheat with a splash of water and stir well."
+    ]
+   }
+  },
+  {
+   "slug": "sambousek",
+   "cat": "app",
+   "time": 60,
+   "servings": 8,
+   "country": {
+    "ar": "مصر والشام",
+    "en": "Egypt & Levant"
+   },
+   "ar": {
+    "name": "سمبوسك",
+    "desc": "العجينة الرقيقة المحشوة جبنة أو لحمة مفرومة والمقفولة مثلث أو نصف قمر، بتتقلي مقرمشة، فتار رمضان والعزومات.",
+    "ing": [
+     "لفة عجينة سمبوسك (أو عجينة رقيقة)",
+     "للحشو الجبنة: 250 جم جبنة بيضا مخلوطة بشوية موزاريلا وبقدونس",
+     "أو للحشو اللحمة: ربع كيلو لحمة مفرومة مع بصل وبهارات وصنوبر",
+     "زيت للقلي"
+    ],
+    "steps": [
+     "للحشو اللحمة: شوحي البصل، ضيفي اللحمة والبهارات لحد ما تستوي، وبرديها.",
+     "قطعي العجينة شرايط طويلة.",
+     "حطي ملعقة حشو في أول الشريط ولفيها مثلث على مثلث لحد الآخر.",
+     "اقفلي الطرف بشوية ماء ودقيق.",
+     "اقليها في زيت سخن متوسط لحد ما تبقى ذهبية ومقرمشة.",
+     "قدميها سخنة."
+    ],
+    "notes": [
+     "اقفلي السمبوسك كويس: الحشوة الجبنة بتطلع في الزيت لو فيه فتحة.",
+     "ممكن تتخزن نية في الفريزر في أكياس، وتتقلي على طول من غير فك."
+    ]
+   },
+   "en": {
+    "name": "Sambousek",
+    "desc": "Thin pastry stuffed with cheese or spiced minced meat, folded into triangles or half-moons and fried crisp; Ramadan iftar and party favorite.",
+    "ing": [
+     "1 pack sambousek pastry (or thin dough)",
+     "Cheese filling: 250 g white cheese with some mozzarella and parsley",
+     "Or meat filling: 250 g minced meat with onion, spices and pine nuts",
+     "Oil for frying"
+    ],
+    "steps": [
+     "For meat: sauté onion, add meat and spices until cooked; cool.",
+     "Cut the pastry into long strips.",
+     "Place a spoon of filling at one end and fold triangle over triangle to the end.",
+     "Seal the tip with a little water-flour mix.",
+     "Fry in medium-hot oil until golden and crispy.",
+     "Serve hot."
+    ],
+    "notes": [
+     "Seal sambousek well: cheese filling leaks into the oil through any gap.",
+     "They freeze well uncooked in bags; fry straight from frozen without thawing."
+    ]
+   }
+  },
+  {
+   "slug": "mahalabia",
+   "cat": "dessert",
+   "time": 20,
+   "servings": 6,
+   "country": {
+    "ar": "مصر والشام",
+    "en": "Egypt & Levant"
+   },
+   "ar": {
+    "name": "مهلبية",
+    "desc": "حلو اللبن البارد بالنشا: قوام كريمي ناعم، بتتزين بالمكسرات والقرفة وجوز الهند، أسرع حلو ممكن تعمليه.",
+    "ing": [
+     "لتر لبن",
+     "نصف كوب سكر",
+     "4 ملاعق كبيرة نشا",
+     "ملعقة صغيرة ماء زهر أو فانيليا",
+     "مكسرات وجوز هند وقرفة للتزيين"
+    ],
+    "steps": [
+     "دوبي النشا في كوب من اللبن البارد على جنب.",
+     "سخني باقي اللبن مع السكر لحد ما يغلي.",
+     "ضيفي النشا المداب مع التقليب المستمر.",
+     "سيبيها تغلي 3-4 دقايق لحد ما تتقل وتلمع، وضيفي ماء الزهر.",
+     "صبيها في أطباق وسيبيها تبرد وبعدين التلاجة ساعتين.",
+     "زينيها وقدميها باردة."
+    ],
+    "notes": [
+     "التقليب المستمر هو السر: النشا بتتلزق في القاع وبتتحرق لو سبتيها.",
+     "غطي سطحها وهيا بتبرد عشان متعملش طبقة قشرة."
+    ]
+   },
+   "en": {
+    "name": "Mahalabia (Milk Pudding)",
+    "desc": "Cold milk pudding set with starch: smooth creamy texture, topped with nuts, cinnamon and coconut; the quickest dessert you can make.",
+    "ing": [
+     "1 liter milk",
+     "1/2 cup sugar",
+     "4 tbsp starch",
+     "1 tsp orange blossom water or vanilla",
+     "Nuts, coconut and cinnamon for topping"
+    ],
+    "steps": [
+     "Dissolve the starch in one cup of cold milk on the side.",
+     "Heat the rest of the milk with sugar until it boils.",
+     "Add the dissolved starch while stirring constantly.",
+     "Simmer 3-4 minutes until thick and glossy; add blossom water.",
+     "Pour into bowls, cool, then refrigerate 2 hours.",
+     "Top and serve cold."
+    ],
+    "notes": [
+     "Constant stirring is the secret: starch sticks to the bottom and burns if you leave it.",
+     "Cover the surface while cooling so it doesn't form a skin."
+    ]
+   }
+  },
+  {
+   "slug": "konafa-bil-manga",
+   "cat": "dessert",
+   "time": 40,
+   "servings": 8,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "كنافة بالمانجو",
+    "desc": "الكنافة المصرية بنسخة الصيف: طبقات كنافة مقرمشة بالسمنة مع كريمة وقطع مانجو طازة، حلو العزومات الصيفي الأول.",
+    "ing": [
+     "نصف كيلو كنافة",
+     "كوب سمنة ذايبة",
+     "ربع كوب سكر",
+     "2 كوب كريمة خفق",
+     "3 مانجات ناضجة",
+     "شربات بارد (كوب سكر ونص كوب ماء)"
+    ],
+    "steps": [
+     "فتتي الكنافة واخلطيها مع السمنة والسكر.",
+     "افردي نصها في صينية مدهونة واضغطيها، وادخليها فرن 180 درجة 15 دقيقة.",
+     "ضيفي طبقة الكريمة وقطع المانجو.",
+     "غطيها بباقي الكنافة وارجعيها الفرن 20 دقيقة لحد ما الوش يتحمر.",
+     "صبي الشربات البارد عليها وهيا سخنة وسيبيها تتشرب.",
+     "قدميها دافية أو باردة."
+    ],
+    "notes": [
+     "المانجو الناضجة المعقولة بتدوب تحت السكينة من غير ما تتقطع: لو صلبة هتبوظ القوام.",
+     "الشربات لازم يبرد تمامًا قبل ما يتصب عشان الكنافة تفضل مقرمشة."
+    ]
+   },
+   "en": {
+    "name": "Kunafa with Mango",
+    "desc": "Egyptian kunafa, summer edition: crisp ghee-baked kunafa layers with whipped cream and fresh mango; the season's top party dessert.",
+    "ing": [
+     "500 g kunafa pastry",
+     "1 cup melted ghee",
+     "1/4 cup sugar",
+     "2 cups whipping cream",
+     "3 ripe mangoes",
+     "Cold syrup (1 cup sugar, 1/2 cup water)"
+    ],
+    "steps": [
+     "Shred the kunafa and mix with ghee and sugar.",
+     "Press half into a greased tray; bake at 180°C for 15 minutes.",
+     "Add a layer of cream and mango pieces.",
+     "Cover with the remaining kunafa; bake 20 more minutes until the top browns.",
+     "Pour the cold syrup over it while hot and let it soak.",
+     "Serve warm or cold."
+    ],
+    "notes": [
+     "Properly ripe mango yields to the knife without mashing: firm mango ruins the texture.",
+     "The syrup must be fully cold before pouring so the kunafa stays crisp."
+    ]
+   }
+  },
+  {
+   "slug": "mahshi-koromb",
+   "cat": "main",
+   "time": 90,
+   "servings": 6,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "محشي كرنب",
+    "desc": "ورق الكرنب المسلوق المحشو أرز متبل بالبصل والشبت والصلصة، بيتلف صوابع ويتطبخ في شوربة بالثوم واللمون، من أحب المحاشي للبيت المصري.",
+    "ing": [
+     "كرنبة كبيرة",
+     "2 كوب أرز",
+     "2 بصلة مفرومة ناعم",
+     "حزمة شبت وبقدونس",
+     "ملعقة كبيرة صلصة طماطم",
+     "ثوم ولمون وكمون للشوربة",
+     "ملح وفلفل"
+    ],
+    "steps": [
+     "افصلي ورق الكرنب واسلقيه 3 دقايق لحد ما يلين، وقطعي العرق التخين.",
+     "اخلطي الأرز مع البصل والخضرة والصلصة والملح والفلفل.",
+     "حطي ملعقة من الخليط في كل ورقة ولفيها صباع مظبوط مش واسع.",
+     "رصيها في حلة على طبقة من أعناق الكرنب.",
+     "غطيها بشوربة فيها ثوم مدقوق وكمون، ودوسي عليها بطبق تقيل.",
+     "اطبخيها على نار هادية 45 دقيقة، وضيفي اللمون في الآخر."
+    ],
+    "notes": [
+     "اللفة الوسيعة بتتفك في السلق: لفيها مظبوطة من غير ما تشدي أوي.",
+     "الطبق التقيل فوق المحشي بيمنعه من الفك أثناء الغليان - ده سر ثباته."
+    ]
+   },
+   "en": {
+    "name": "Stuffed Cabbage (Mahshi Koromb)",
+    "desc": "Boiled cabbage leaves stuffed with herbed rice, rolled into fingers and simmered in garlic-lemon broth; Egypt's most loved mahshi.",
+    "ing": [
+     "1 large cabbage",
+     "2 cups rice",
+     "2 finely chopped onions",
+     "1 bunch dill and parsley",
+     "1 tbsp tomato paste",
+     "Garlic, lemon and cumin for the broth",
+     "Salt and pepper"
+    ],
+    "steps": [
+     "Separate the cabbage leaves, boil 3 minutes until soft, and trim the thick ribs.",
+     "Mix rice with onion, herbs, tomato paste, salt and pepper.",
+     "Place a spoon of filling in each leaf and roll into a neat, not-too-fat finger.",
+     "Arrange in a pot over a layer of cabbage stems.",
+     "Cover with broth containing crushed garlic and cumin; weigh down with a heavy plate.",
+     "Cook on low heat 45 minutes; add lemon at the end."
+    ],
+    "notes": [
+     "A loose roll unravels while boiling: roll snugly without over-tightening.",
+     "The heavy plate on top keeps the rolls from opening while boiling - the secret to their shape."
+    ]
+   }
+  },
+  {
+   "slug": "fattet-hummus",
+   "cat": "breakfast",
+   "time": 40,
+   "servings": 4,
+   "country": {
+    "ar": "الشام",
+    "en": "Levant"
+   },
+   "ar": {
+    "name": "فتة حمص",
+    "desc": "عيش محمص عليه حمص مسلوق ولبن زبادي بالطحينة وثوم، وفوقها سمنة محمرة بالصنوبر، فطار شامي بيشبع ويعسل.",
+    "ing": [
+     "2 كوب حمص مسلوق",
+     "2 رغيف عيش محمر مكسر",
+     "2 كوب زبادي",
+     "3 ملاعق كبيرة طحينة",
+     "2 فص ثوم",
+     "عصير لمونة",
+     "سمنة وصنوبر وبقدونس للوش",
+     "كمون وملح"
+    ],
+    "steps": [
+     "سخني الحمص بشوية من ميته وملح وكمون.",
+     "اخلطي الزبادي مع الطحينة والثوم واللمون والملح.",
+     "رصي العيش المحمر في طبق التقديم وبلليه بشوية شوربة الحمص.",
+     "حطي نص الحمص، بعدين خليط الزبادي، بعدين باقي الحمص.",
+     "حمري السمنة مع الصنوبر وصبيها على الوش.",
+     "زينيها بالبقدونس وقدميها فورًا."
+    ],
+    "notes": [
+     "الفتة بتتاكل فورًا: العيش بيتبلد لو استنى، فجهزي كل حاجة الأول ورصي آخر حاجة.",
+     "لو هتستخدمي حمص علبة، سخنيه كويس لحد الغليان قبل الاستخدام."
+    ]
+   },
+   "en": {
+    "name": "Fattet Hummus",
+    "desc": "Toasted bread under warm chickpeas and garlicky tahini yogurt, crowned with ghee-browned pine nuts; a Levantine breakfast that fills and delights.",
+    "ing": [
+     "2 cups cooked chickpeas",
+     "2 toasted bread loaves, broken",
+     "2 cups yogurt",
+     "3 tbsp tahini",
+     "2 garlic cloves",
+     "Juice of 1 lemon",
+     "Ghee, pine nuts and parsley for the top",
+     "Cumin and salt"
+    ],
+    "steps": [
+     "Warm the chickpeas with some of their water, salt and cumin.",
+     "Mix yogurt with tahini, garlic, lemon and salt.",
+     "Layer the toasted bread in the serving dish and moisten with some chickpea broth.",
+     "Add half the chickpeas, then the yogurt mix, then the rest of the chickpeas.",
+     "Brown the ghee with pine nuts and pour over the top.",
+     "Garnish with parsley and serve immediately."
+    ],
+    "notes": [
+     "Fatta is eaten immediately: the bread goes soggy if it waits, so prep everything first and assemble last.",
+     "If using canned chickpeas, heat them to a full boil before use."
+    ]
+   }
+  },
+  {
+   "slug": "torshi",
+   "cat": "app",
+   "time": 15,
+   "servings": 8,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "طرشي (مخلل)",
+    "desc": "اللمون والجزر والخيار المخلل بالملح والخل والثوم، جنب كل أكلة مصرية تقيلة بيفتح النفس ويوزن الطعم.",
+    "ing": [
+     "4 لمونات",
+     "3 جزرات",
+     "3 خيارات",
+     "2 فص ثوم",
+     "ملعقة كبيرة ملح",
+     "كوب خل مخفف بكوب ماء",
+     "شطة حسب الرغبة"
+    ],
+    "steps": [
+     "اغسلي الخضار كويس وقطعيه قطع متوسطة.",
+     "عقمي برطمان بماء مغلي ونشفيه تمامًا.",
+     "رصي الخضار في البرطمان مع الثوم والشطة.",
+     "دوبي الملح في الخل والماء وصبيه لحد ما يغطي الخضار تمامًا.",
+     "اقفلي البرطمان كويس وسيبيه في مكان دافي 4-7 أيام.",
+     "بعد الفتح خزنيه في التلاجة."
+    ],
+    "notes": [
+     "أي خضار فوق سطح السائل بيتعفن: تأكدي إن كل حاجة مغطاة تمامًا بالسائل.",
+     "لو ظهر عفن أو ريحة غريبة ارمي البرطمان كله، متاكلوش أبدًا."
+    ],
+    "notes_en_placeholder": ""
+   },
+   "en": {
+    "name": "Torshi (Pickles)",
+    "desc": "Lemons, carrots and cucumbers pickled in salt, vinegar and garlic; beside every heavy Egyptian dish to open the appetite.",
+    "ing": [
+     "4 lemons",
+     "3 carrots",
+     "3 cucumbers",
+     "2 garlic cloves",
+     "1 tbsp salt",
+     "1 cup vinegar diluted with 1 cup water",
+     "Chili to taste"
+    ],
+    "steps": [
+     "Wash the vegetables well and cut into medium pieces.",
+     "Sterilize a jar with boiling water and dry it completely.",
+     "Pack the vegetables with the garlic and chili.",
+     "Dissolve the salt in the vinegar-water and pour to cover the vegetables fully.",
+     "Seal and leave in a warm spot 4-7 days.",
+     "Refrigerate after opening."
+    ],
+    "notes": [
+     "Any vegetable above the brine surface will mold: keep everything fully submerged.",
+     "If mold or a strange smell appears, discard the whole jar, never eat it."
+    ]
+   }
+  },
+  {
+   "slug": "duqqa",
+   "cat": "app",
+   "time": 15,
+   "servings": 8,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "دقة",
+    "desc": "خلطة المكسرات والبهارات المحمصة المطحونة: بندق وسمسم وكزبرة وكمون، بتتاكل بالعيش المغموس في زيت الزيتون، وبتتحط على الكبدة والفول.",
+    "ing": [
+     "كوب بندق أو فول سوداني",
+     "نصف كوب سمسم",
+     "2 ملعقة كبيرة كزبرة ناشفة",
+     "ملعقة كبيرة كمون",
+     "ملح وفلفل"
+    ],
+    "steps": [
+     "حمري البندق في الفرن أو على النار وافرميه خشن.",
+     "حمري السمسم لحد ما ياخد لون ذهبي فاتح.",
+     "حمري الكزبرة والكمون دقيقة عشان ريحتهم تطلع.",
+     "اطحني كل حاجة طحن خشن مش ناعم (في الكبة نبضات قصيرة).",
+     "ضيفي الملح والفلفل وخزنيها في برطمان محكم."
+    ],
+    "notes": [
+     "الطحينة الناعمة غلط: الدقة لازم تبقى حبيبات محسوسة، فاطحني على دفعات قصيرة.",
+     "السمسم بيتحرق في ثانية: قلبي باستمرار وارفعيه فور ما ياخد لون."
+    ]
+   },
+   "en": {
+    "name": "Duqqa",
+    "desc": "A roasted nut-and-spice blend: hazelnuts, sesame, coriander and cumin, eaten with bread dipped in olive oil, or sprinkled over liver and ful.",
+    "ing": [
+     "1 cup hazelnuts or peanuts",
+     "1/2 cup sesame seeds",
+     "2 tbsp dried coriander",
+     "1 tbsp cumin",
+     "Salt and pepper"
+    ],
+    "steps": [
+     "Roast the nuts in the oven or a pan; crush them coarsely.",
+     "Toast the sesame until lightly golden.",
+     "Toast the coriander and cumin for a minute until fragrant.",
+     "Grind everything coarsely, not fine (short pulses in a processor).",
+     "Add salt and pepper; store in an airtight jar."
+    ],
+    "notes": [
+     "Smooth powder is wrong: duqqa must keep a crunchy texture, so grind in short bursts.",
+     "Sesame burns in a second: stir constantly and remove the moment it colors."
+    ]
+   }
+  },
+  {
+   "slug": "ayran-mint",
+   "cat": "app",
+   "time": 10,
+   "servings": 4,
+   "country": {
+    "ar": "الشام وتركيا",
+    "en": "Levant & Turkey"
+   },
+   "ar": {
+    "name": "عيران بالنعناع",
+    "desc": "مشروب الزبادي البارد بالملح والنعناع، بيروي في الحر وبيهضم الأكل التقيل، جنب الكبسة والمشاوي بيبقى مثالي.",
+    "ing": [
+     "2 كوب زبادي",
+     "2 كوب ماء بارد",
+     "ملعقة صغيرة ملح",
+     "ملعقة كبيرة نعناع ناشف أو طازة مفروم",
+     "تدخينة ثوم مدقوق (اختياري)"
+    ],
+    "steps": [
+     "اخفقي الزبادي مع الماء والملح في الخلاط دقيقة لحد ما يرغي.",
+     "ضيفي النعناع واخفقي ثواني.",
+     "قدميه بارد جدًا مع ثلج."
+    ],
+    "notes": [
+     "الزبادي اللي فاتحه من زمان في التلاجة متستعملوش لو فاتح عليه أكتر من 5 أيام.",
+     "اضربيه قبل التقديم مباشرة عشان الرغوة والقوام."
+    ]
+   },
+   "en": {
+    "name": "Mint Ayran",
+    "desc": "Cold salted yogurt drink with mint; refreshing in the heat and settles heavy food, perfect beside kabsa and grills.",
+    "ing": [
+     "2 cups yogurt",
+     "2 cups cold water",
+     "1 tsp salt",
+     "1 tbsp dried mint or chopped fresh",
+     "Hint of crushed garlic (optional)"
+    ],
+    "steps": [
+     "Blend yogurt with water and salt for a minute until frothy.",
+     "Add the mint and blend a few seconds.",
+     "Serve very cold over ice."
+    ],
+    "notes": [
+     "Don't use yogurt that has been open in the fridge more than 5 days.",
+     "Blend right before serving for the foam and texture."
+    ]
+   }
+  },
+  {
+   "slug": "bechamel-pasta",
+   "cat": "main",
+   "time": 60,
+   "servings": 6,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "مكرونة بشاميل",
+    "desc": "المكرونة باللحمة المفرومة بين طبقتين بشاميل كريمي، وشها ذهبي من الفرن، أكلة الجمعة اللي بتفرح البيت كله.",
+    "ing": [
+     "500 جم مكرونة قلم",
+     "نصف كيلو لحمة مفرومة",
+     "بصلة مفرومة",
+     "للبشاميل: 4 أكواب لبن و4 ملاعق كبيرة دقيق و4 ملاعق سمنة",
+     "بيضة",
+     "ملح وفلفل وجوزة"
+    ],
+    "steps": [
+     "اسلقي المكرونة نص سلقة وصفيها.",
+     "شوحي البصل واللحمة بالبهارات لحد ما تستوي.",
+     "للبشاميل: سخني السمنة، ضيفي الدقيق وقلبي دقيقتين، وبعدين اللبن بالتدريج مع تقليب مستمر لحد ما يتقل.",
+     "اخفقي البيضة في كوب وضيفي ليها معلقتين بشاميل سخن وبعدين ارجعيها للبشاميل.",
+     "رصي طبقة بشاميل، بعدين مكرونة مخلوطة باللحمة، وبعدين بشاميل على الوش.",
+     "ادخليها فرن 200 درجة 25 دقيقة لحد ما الوش يتحمر."
+    ],
+    "notes": [
+     "البيضة النية لازم تتخلط ببشاميل سخن الأول (تسخين تدريجي) عشان متتجبنش.",
+     "سيبي الصينية ترتاح 15 دقيقة بعد الفرن قبل التقطيع عشان الطبقات تمسك."
+    ]
+   },
+   "en": {
+    "name": "Bechamel Pasta Bake",
+    "desc": "Penne with spiced minced meat between two creamy bechamel layers, golden from the oven; the Friday dish that makes the whole house happy.",
+    "ing": [
+     "500 g penne",
+     "500 g minced beef",
+     "1 chopped onion",
+     "Bechamel: 4 cups milk, 4 tbsp flour, 4 tbsp ghee",
+     "1 egg",
+     "Salt, pepper and nutmeg"
+    ],
+    "steps": [
+     "Half-boil the pasta and drain.",
+     "Sauté onion and meat with spices until cooked.",
+     "Bechamel: melt ghee, stir in flour 2 minutes, then add milk gradually with constant stirring until thick.",
+     "Whisk the egg in a cup, temper it with two spoons of hot bechamel, then stir back into the pot.",
+     "Layer bechamel, then pasta mixed with meat, then bechamel on top.",
+     "Bake at 200°C for 25 minutes until the top browns."
+    ],
+    "notes": [
+     "The raw egg must be tempered with hot bechamel first or it curdles.",
+     "Rest the tray 15 minutes out of the oven before cutting so the layers hold."
+    ]
+   }
+  },
+  {
+   "slug": "shorbet-khudar",
+   "cat": "app",
+   "time": 35,
+   "servings": 4,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "شوربة خضار",
+    "desc": "شوربة الخضار الصافية بالجزر والكوسة والبطاطس والفاصوليا الخضرا، خفيفة وصحية وبتنفع فطار رمضان وأي وقت.",
+    "ing": [
+     "2 جزرة",
+     "2 كوسة",
+     "2 بطاطس",
+     "كوب فاصوليا خضرا مقطعة",
+     "بصلة",
+     "6 أكواب ماء أو شوربة",
+     "ملح وفلفل",
+     "شعيرية صغيرة (اختياري)"
+    ],
+    "steps": [
+     "قطعي كل الخضار مكعبات متوسطة.",
+     "شوحي البصلة دقيقتين في معلقة سمنة.",
+     "ضيفي الخضار والماء والملح وسيبيها تغلي 25 دقيقة.",
+     "لو عايزاها بالشعيرية ضيفيها آخر 8 دقايق.",
+     "ظبطي الملح وقدميها سخنة."
+    ],
+    "notes": [
+     "اغسلي الخضار كويس قبل التقطيع خصوصًا الكوسة والفاصوليا.",
+     "الشوربة تفضل في التلاجة 3 أيام في علبة محكمة، وسخنيها لحد الغليان."
+    ]
+   },
+   "en": {
+    "name": "Vegetable Soup",
+    "desc": "Clear soup of carrots, zucchini, potatoes and green beans; light and healthy, good for Ramadan iftar or any time.",
+    "ing": [
+     "2 carrots",
+     "2 zucchini",
+     "2 potatoes",
+     "1 cup cut green beans",
+     "1 onion",
+     "6 cups water or stock",
+     "Salt and pepper",
+     "Fine noodles (optional)"
+    ],
+    "steps": [
+     "Cut all vegetables into medium cubes.",
+     "Sauté the onion 2 minutes in a spoon of ghee.",
+     "Add vegetables, water and salt; boil 25 minutes.",
+     "If using noodles, add them in the last 8 minutes.",
+     "Adjust salt and serve hot."
+    ],
+    "notes": [
+     "Wash vegetables well before cutting, especially zucchini and beans.",
+     "Keeps 3 days refrigerated in a sealed box; reheat to a full boil."
+    ]
+   }
+  },
+  {
+   "slug": "okra-salad-baladi",
+   "cat": "app",
+   "time": 10,
+   "servings": 4,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "سلطة بلدي",
+    "desc": "السلطة المصرية اليومية: طماطم وخيار وبصل وبقدونس بلمون وزيت وكمون، جنب أي أكل وبتتعمل في 5 دقايق.",
+    "ing": [
+     "3 طماطم",
+     "2 خيار",
+     "بصلة صغيرة",
+     "حزمة بقدونس",
+     "عصير لمونة",
+     "2 ملعقة كبيرة زيت",
+     "ملح وكمون"
+    ],
+    "steps": [
+     "قطعي الطماطم والخيار مكعبات صغيرة.",
+     "افرمي البصل والبقدونس ناعم.",
+     "ضيفي اللمون والزيت والملح والكمون وقلبي.",
+     "قدميها فورًا جنب الأكل."
+    ],
+    "notes": [
+     "البصل بيريح لو اتقطع بدري: ضيفيه آخر حاجة قبل التقديم.",
+     "السلطة دي بتتاكل طازة في نفس اليوم، مبتتحملش تخزين."
+    ]
+   },
+   "en": {
+    "name": "Baladi Salad",
+    "desc": "Egypt's everyday salad: tomatoes, cucumber, onion and parsley with lemon, oil and cumin; beside any dish, ready in 5 minutes.",
+    "ing": [
+     "3 tomatoes",
+     "2 cucumbers",
+     "1 small onion",
+     "1 bunch parsley",
+     "Juice of 1 lemon",
+     "2 tbsp oil",
+     "Salt and cumin"
+    ],
+    "steps": [
+     "Dice the tomatoes and cucumbers small.",
+     "Mince the onion and parsley finely.",
+     "Add lemon, oil, salt and cumin; toss.",
+     "Serve immediately beside the meal."
+    ],
+    "notes": [
+     "Onion turns sharp if cut early: add it last, right before serving.",
+     "This salad is eaten fresh the same day; it doesn't keep."
+    ]
+   }
+  },
+  {
+   "slug": "tuna-pasta-salad",
+   "cat": "app",
+   "time": 20,
+   "servings": 4,
+   "country": {
+    "ar": "عالمي",
+    "en": "International"
+   },
+   "ar": {
+    "name": "سلطة مكرونة بالتونة",
+    "desc": "مكرونة مسلوقة باردة مع تونة وذرة وزيتون ومايونيز باللمون، سلطة بتشبع وتنفع أكل عشا خفيف أو لانش الشغل.",
+    "ing": [
+     "300 جم مكرونة قلم",
+     "علبة تونة مصفاة",
+     "كوب ذرة",
+     "نصف كوب زيتون شرايح",
+     "3 ملاعق كبيرة مايونيز",
+     "عصير لمونة",
+     "ملح وفلفل وخس"
+    ],
+    "steps": [
+     "اسلقي المكرونة كاملة في ماء مملح وصفيها وبرديها تحت ماء جاري.",
+     "اخلطيها مع التونة والذرة والزيتون.",
+     "اخفقي المايونيز مع اللمون والملح والفلفل.",
+     "قلبي السلطة بالصوص وقدميها على ورق خس."
+    ],
+    "notes": [
+     "بردّي المكرونة كويس قبل الخلط: المايونيز بيفصل على المكرونة السخنة.",
+     "سلطة فيها مايونيز متفضلش بره التلاجة أكتر من ساعة، خصوصًا في الحر."
+    ]
+   },
+   "en": {
+    "name": "Tuna Pasta Salad",
+    "desc": "Chilled boiled pasta with tuna, corn, olives and lemon mayonnaise; a filling salad that works as a light dinner or work lunch.",
+    "ing": [
+     "300 g penne",
+     "1 can tuna, drained",
+     "1 cup corn",
+     "1/2 cup sliced olives",
+     "3 tbsp mayonnaise",
+     "Juice of 1 lemon",
+     "Salt, pepper and lettuce"
+    ],
+    "steps": [
+     "Boil the pasta fully in salted water, drain and cool under running water.",
+     "Mix with tuna, corn and olives.",
+     "Whisk mayonnaise with lemon, salt and pepper.",
+     "Toss the salad with the dressing and serve over lettuce leaves."
+    ],
+    "notes": [
+     "Cool the pasta well before mixing: mayonnaise splits on hot pasta.",
+     "A mayonnaise salad must not stay outside the fridge more than an hour, especially in heat."
+    ]
+   }
+  },
+  {
+   "slug": "sujuk-eggs",
+   "cat": "breakfast",
+   "time": 20,
+   "servings": 2,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "بيض بالسجق",
+    "desc": "السجق البلدي الحراق يتشوح وتتكسر عليه بيضتين، فطار سريع تقيل الطعم بيفكرك بالبيت الكبير.",
+    "ing": [
+     "200 جم سجق بلدي",
+     "2 بيضة",
+     "طماطم مقطعة",
+     "فلفل أخضر",
+     "ملعقة زبدة أو سمنة"
+    ],
+    "steps": [
+     "قطعي السجق دواير وشوحيه في السمنة لحد ما يطلع دهنه ويتحمر.",
+     "ضيفي الطماطم والفلفل دقيقتين.",
+     "اكسري البيض فوقهم وغطي الطاسة 3 دقايق لحد ما البياض يمسك.",
+     "قدميه في الطاسة مع عيش بلدي سخن."
+    ],
+    "notes": [
+     "البيض لازم يستوي لحد ما البياض يبقى متماسك تمامًا، خصوصًا لو البيض مش مبستر.",
+     "السجق مالح وبهراته قوية: ذوقي قبل ما تضيفي أي ملح."
+    ]
+   },
+   "en": {
+    "name": "Eggs with Sujuk",
+    "desc": "Spicy Egyptian sausage seared with two eggs cracked over it; a quick, deeply flavored breakfast of big family houses.",
+    "ing": [
+     "200 g sujuk sausage",
+     "2 eggs",
+     "1 chopped tomato",
+     "1 green pepper",
+     "1 tbsp butter or ghee"
+    ],
+    "steps": [
+     "Slice the sujuk and sear in ghee until it releases its fat and browns.",
+     "Add tomato and pepper for 2 minutes.",
+     "Crack the eggs over them and cover the pan 3 minutes until the whites set.",
+     "Serve in the pan with hot baladi bread."
+    ],
+    "notes": [
+     "Eggs must cook until the whites are fully firm, especially if not pasteurized.",
+     "Sujuk is salty and heavily spiced: taste before adding any salt."
+    ]
+   }
+  },
+  {
+   "slug": "lentil-koshari-soup",
+   "cat": "app",
+   "time": 40,
+   "servings": 4,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "شوربة كشري عدس",
+    "desc": "شوربة العدس بنكهة الكشري: عدس وأرز وبصل محمر وشوية شعيرية، غنية وتشبع وتكفي لوحدها عشا شتوي.",
+    "ing": [
+     "كوب عدس أسمر",
+     "نصف كوب أرز",
+     "بصلة محمرة للتزيين",
+     "بصلة مفرومة للشوربة",
+     "كوب شعيرية صغيرة",
+     "ملح وكمون وثوم",
+     "لمون"
+    ],
+    "steps": [
+     "اسلقي العدس في 5 أكواب ماء 20 دقيقة.",
+     "ضيفي الأرز والبصل المفروم وكملي 20 دقيقة.",
+     "حمري الشعيرية في معلقة سمنة وضيفيها للشوربة 5 دقايق.",
+     "حمري البصلة الشرايح لحد ما تبقى بنية مقرمشة.",
+     "قدمي الشوربة وفوقها البصل المحمر، مع لمون وكمون."
+    ],
+    "notes": [
+     "العدس الأسمر محتاج سلق أطول من الأصفر: لو لسه ناشف زودي 10 دقايق.",
+     "الشوربة بتتقل لما تقف: خففيها بماء سخن عند التسخين."
+    ]
+   },
+   "en": {
+    "name": "Lentil Koshari Soup",
+    "desc": "Lentil soup with koshari flavor: brown lentils, rice, crispy onions and fine noodles; rich and filling enough to be a winter dinner alone.",
+    "ing": [
+     "1 cup brown lentils",
+     "1/2 cup rice",
+     "1 fried onion for topping",
+     "1 chopped onion for the soup",
+     "1 cup fine noodles",
+     "Salt, cumin and garlic",
+     "Lemon"
+    ],
+    "steps": [
+     "Boil the lentils in 5 cups of water for 20 minutes.",
+     "Add the rice and chopped onion; simmer 20 more minutes.",
+     "Brown the noodles in a spoon of ghee and add to the soup for 5 minutes.",
+     "Fry the sliced onion until brown and crispy.",
+     "Serve topped with the crispy onion, with lemon and cumin."
+    ],
+    "notes": [
+     "Brown lentils need longer than yellow: add 10 minutes if still firm.",
+     "The soup thickens as it stands: loosen with hot water when reheating."
+    ]
+   }
+  },
+  {
+   "slug": "sesame-cookies",
+   "cat": "dessert",
+   "time": 35,
+   "servings": 20,
+   "country": {
+    "ar": "مصر",
+    "en": "Egypt"
+   },
+   "ar": {
+    "name": "بسكويت السمسم",
+    "desc": "بسكويت مقرمش مغطى سمسم محمص، من أحلى حاجات الشاي، سهل وبيتحفظ في العلبة أسابيع.",
+    "ing": [
+     "2 كوب دقيق",
+     "نصف كوب سكر",
+     "نصف كوب سمنة بدرجة حرارة الغرفة",
+     "بيضة",
+     "ملعقة صغيرة بيكنج باودر وفانيليا",
+     "كوب سمسم محمص",
+     "ربع كوب لبن"
+    ],
+    "steps": [
+     "اخلطي السمنة مع السكر لحد ما يبقى كريمي.",
+     "ضيفي البيضة والفانيليا واللبن.",
+     "ضيفي الدقيق والبيكنج باودر واعجني عجينة طرية.",
+     "شكلي دواير صغيرة وغطسي وشها في السمسم.",
+     "رصيها في صينية على ورق زبدة.",
+     "ادخليها فرن 180 درجة 18-20 دقيقة لحد ما الأطراف تدور."
+    ],
+    "notes": [
+     "البسكويت بيطلع طري من الفرن وبيقرمش لما يبرد: متزوديش وقت الفرن عشان يبقى طري في إيدك.",
+     "خزنيه في علبة محكمة بعيد عن الرطوبة عشان يفضل مقرمش."
+    ]
+   },
+   "en": {
+    "name": "Sesame Cookies",
+    "desc": "Crisp cookies coated in toasted sesame; tea time's best friend, easy to make and keeps for weeks in a tin.",
+    "ing": [
+     "2 cups flour",
+     "1/2 cup sugar",
+     "1/2 cup room-temperature ghee",
+     "1 egg",
+     "1 tsp baking powder and vanilla",
+     "1 cup toasted sesame",
+     "1/4 cup milk"
+    ],
+    "steps": [
+     "Cream the ghee with sugar.",
+     "Add the egg, vanilla and milk.",
+     "Add flour and baking powder; knead into a soft dough.",
+     "Shape small discs and press their tops into the sesame.",
+     "Arrange on a parchment-lined tray.",
+     "Bake at 180°C for 18-20 minutes until the edges color."
+    ],
+    "notes": [
+     "Cookies come out soft and crisp up as they cool: don't extend the bake because they feel soft in hand.",
+     "Store in an airtight tin away from moisture to keep them crisp."
+    ]
+   }
   }
  ]
 }
