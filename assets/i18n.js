@@ -1,7 +1,7 @@
 (function(){
 var L={
 en:{
-'nav.atlas':'Atlas','nav.day':'Day','nav.world':'World','nav.football':'Football','nav.markets':'Markets','nav.crashes':'Crashes','nav.crypto':'Crypto','nav.countries':'Countries','nav.learn':'Learn','nav.recipes':'Recipes',
+'nav.atlas':'Atlas','nav.day':'Day','nav.world':'World','nav.football':'Football','nav.markets':'Markets','nav.crashes':'Crashes','nav.crypto':'Crypto','nav.countries':'Countries','nav.learn':'Learn','nav.recipes':'Recipes','nav.celebs':'Celebrities',
 'home.h1':"The world's headlines on one map",'home.lede':"Glowing dots are where today's news happened. The color shows the topic making the most noise there. Updated {t}; headlines from the last {h} hours.",
 'home.linkfx':'FX charts and indicators →','home.linkcrypto':'All crypto data →','home.moretopic':'All {t} headlines →','home.nostories':'No stories yet in this section.',
 'layers.all':'All layers','btn.near':'Near me','btn.rand':'Surprise me','btn.reset':'Reset view',
@@ -70,7 +70,7 @@ en:{
 'learn.lede':'Short guides written by hand to explain the stories behind the headlines.','learn.note':'Written for information only. Not investment advice.'
 },
 ar:{
-'nav.atlas':'الخريطة','nav.day':'اليوم','nav.world':'العالم','nav.football':'كرة القدم','nav.markets':'الأسواق','nav.crashes':'الانهيارات','nav.crypto':'الكريبتو','nav.countries':'الدول','nav.learn':'تعلّم','nav.recipes':'أكلات',
+'nav.atlas':'الخريطة','nav.day':'اليوم','nav.world':'العالم','nav.football':'كرة القدم','nav.markets':'الأسواق','nav.crashes':'الانهيارات','nav.crypto':'الكريبتو','nav.countries':'الدول','nav.learn':'تعلّم','nav.recipes':'أكلات','nav.celebs':'مشاهير',
 'home.h1':'عناوين أخبار العالم على خريطة واحدة','home.lede':'النقاط المضيئة هي أماكن أحداث أخبار اليوم. اللون يوضح القسم الأكثر نشاطاً هناك. آخر تحديث {t}، والعناوين من آخر {h} ساعة.',
 'home.linkfx':'رسوم العملات والمؤشرات ←','home.linkcrypto':'كل بيانات الكريبتو ←','home.moretopic':'كل عناوين {t} ←','home.nostories':'لا أخبار في هذا القسم بعد.',
 'layers.all':'كل الأقسام','btn.near':'جنبي','btn.rand':'فاجئني','btn.reset':'إعادة العرض',
@@ -140,7 +140,7 @@ ar:{
 }
 ,
 fr:{
-'nav.atlas':'Atlas','nav.day':'Journée','nav.world':'Monde','nav.football':'Football','nav.markets':'Marchés','nav.crashes':'Krachs','nav.crypto':'Crypto','nav.countries':'Pays','nav.learn':'Apprendre','nav.recipes':'Recettes',
+'nav.atlas':'Atlas','nav.day':'Journée','nav.world':'Monde','nav.football':'Football','nav.markets':'Marchés','nav.crashes':'Krachs','nav.crypto':'Crypto','nav.countries':'Pays','nav.learn':'Apprendre','nav.recipes':'Recettes','nav.celebs':'Célébrités',
 'home.h1':'Les titres du monde sur une carte','home.lede':"Les points lumineux marquent les lieux de l'actualité du jour. La couleur montre le sujet le plus couvert. Mis à jour {t} ; titres des {h} dernières heures.",
 'home.linkfx':'Graphiques et indicateurs de change →','home.linkcrypto':'Toutes les données crypto →','home.moretopic':'Tous les titres {t} →','home.nostories':'Pas encore de sujets dans cette section.',
 'layers.all':'Toutes les couches','btn.near':'Près de moi','btn.rand':'Surprenez-moi','btn.reset':'Réinitialiser',
@@ -209,7 +209,7 @@ fr:{
 'learn.lede':'De courts guides écrits à la main pour expliquer les histoires derrière les titres.','learn.note':"Écrit à titre informatif uniquement. Pas un conseil d'investissement."
 },
 es:{
-'nav.atlas':'Atlas','nav.day':'Día','nav.world':'Mundo','nav.football':'Fútbol','nav.markets':'Mercados','nav.crashes':'Crisis','nav.crypto':'Cripto','nav.countries':'Países','nav.learn':'Aprender','nav.recipes':'Recetas',
+'nav.atlas':'Atlas','nav.day':'Día','nav.world':'Mundo','nav.football':'Fútbol','nav.markets':'Mercados','nav.crashes':'Crisis','nav.crypto':'Cripto','nav.countries':'Países','nav.learn':'Aprender','nav.recipes':'Recetas','nav.celebs':'Famosos',
 'home.h1':'Los titulares del mundo en un mapa','home.lede':'Los puntos brillantes marcan dónde ocurrió la noticia de hoy. El color muestra el tema con más cobertura. Actualizado {t}; titulares de las últimas {h} horas.',
 'home.linkfx':'Gráficos e indicadores de divisas →','home.linkcrypto':'Todos los datos cripto →','home.moretopic':'Todos los titulares de {t} →','home.nostories':'Aún no hay noticias en esta sección.',
 'layers.all':'Todas las capas','btn.near':'Cerca de mí','btn.rand':'Sorpréndeme','btn.reset':'Restablecer',
@@ -278,7 +278,7 @@ es:{
 'learn.lede':'Guías cortas escritas a mano para explicar las historias tras los titulares.','learn.note':'Escrito solo con fines informativos. No es asesoramiento de inversión.'
 },
 de:{
-'nav.atlas':'Atlas','nav.day':'Tag','nav.world':'Welt','nav.football':'Fußball','nav.markets':'Märkte','nav.crashes':'Crashes','nav.crypto':'Krypto','nav.countries':'Länder','nav.learn':'Lernen','nav.recipes':'Rezepte',
+'nav.atlas':'Atlas','nav.day':'Tag','nav.world':'Welt','nav.football':'Fußball','nav.markets':'Märkte','nav.crashes':'Crashes','nav.crypto':'Krypto','nav.countries':'Länder','nav.learn':'Lernen','nav.recipes':'Rezepte','nav.celebs':'Promis',
 'home.h1':'Die Schlagzeilen der Welt auf einer Karte','home.lede':'Leuchtende Punkte zeigen, wo die Nachrichten des Tages passiert sind. Die Farbe zeigt das lauteste Thema dort. Aktualisiert {t}; Schlagzeilen der letzten {h} Stunden.',
 'home.linkfx':'FX-Charts und Indikatoren →','home.linkcrypto':'Alle Krypto-Daten →','home.moretopic':'Alle {t}-Schlagzeilen →','home.nostories':'Noch keine Meldungen in diesem Bereich.',
 'layers.all':'Alle Ebenen','btn.near':'In meiner Nähe','btn.rand':'Überrasch mich','btn.reset':'Zurücksetzen',
@@ -347,7 +347,7 @@ de:{
 'learn.lede':'Kurze, handgeschriebene Anleitungen, die die Geschichten hinter den Schlagzeilen erklären.','learn.note':'Nur zu Informationszwecken geschrieben. Keine Anlageberatung.'
 },
 tr:{
-'nav.atlas':'Atlas','nav.day':'Gün','nav.world':'Dünya','nav.football':'Futbol','nav.markets':'Piyasalar','nav.crashes':'Çöküşler','nav.crypto':'Kripto','nav.countries':'Ülkeler','nav.learn':'Öğren','nav.recipes':'Tarifler',
+'nav.atlas':'Atlas','nav.day':'Gün','nav.world':'Dünya','nav.football':'Futbol','nav.markets':'Piyasalar','nav.crashes':'Çöküşler','nav.crypto':'Kripto','nav.countries':'Ülkeler','nav.learn':'Öğren','nav.recipes':'Tarifler','nav.celebs':'Ünlüler',
 'home.h1':'Dünyanın manşetleri tek haritada','home.lede':'Parlayan noktalar günün haberlerinin geçtiği yerler. Renk orada en çok konuşulan konuyu gösterir. Güncelleme {t}; son {h} saatin manşetleri.',
 'home.linkfx':'Döviz grafikleri ve göstergeler →','home.linkcrypto':'Tüm kripto verileri →','home.moretopic':'Tüm {t} manşetleri →','home.nostories':'Bu bölümde henüz haber yok.',
 'layers.all':'Tüm katmanlar','btn.near':'Yakınımda','btn.rand':'Şaşırt beni','btn.reset':'Görünümü sıfırla',
@@ -416,7 +416,7 @@ tr:{
 'learn.lede':'Manşetlerin arkasındaki hikâyeleri anlatan, elle yazılmış kısa rehberler.','learn.note':'Yalnızca bilgi amaçlı yazılmıştır. Yatırım tavsiyesi değildir.'
 },
 ur:{
-'nav.atlas':'نقشہ','nav.day':'دن','nav.world':'دنیا','nav.football':'فٹبال','nav.markets':'منڈیاں','nav.crashes':'گراوٹیں','nav.crypto':'کرپٹو','nav.countries':'ممالک','nav.learn':'سیکھیں','nav.recipes':'ترکیبات',
+'nav.atlas':'نقشہ','nav.day':'دن','nav.world':'دنیا','nav.football':'فٹبال','nav.markets':'منڈیاں','nav.crashes':'گراوٹیں','nav.crypto':'کرپٹو','nav.countries':'ممالک','nav.learn':'سیکھیں','nav.recipes':'ترکیبات','nav.celebs':'مشاهیر',
 'home.h1':'دنیا کی سرخیاں ایک نقشے پر','home.lede':'چمکتے نقطے آج کی خبروں کی جگہیں ہیں۔ رنگ وہاں سب سے زیادہ سنیجانے والے موضوع کو دکھاتا ہے۔ اپڈیٹ {t}؛ پچھلے {h} گھنٹوں کی سرخیاں۔',
 'home.linkfx':'کرنسی چارٹس اور اشارے ←','home.linkcrypto':'تمام کرپٹو ڈیٹا ←','home.moretopic':'{t} کی تمام سرخیاں ←','home.nostories':'اس خانے میں ابھی کوئی خبر نہیں۔',
 'layers.all':'تمام پرتیں','btn.near':'میرے قریب','btn.rand':'حیران کرو','btn.reset':'منظر ری سیٹ',
@@ -485,7 +485,7 @@ ur:{
 'learn.lede':'سرخیوں کے پیچھے کی کہانیاں سمجھانے کے لیے ہاتھ سے لکھی گئی مختصر رہنمائیاں۔','learn.note':'صرف معلومات کے لیے لکھا گیا۔ سرمایہ کاری کا مشورہ نہیں۔'
 },
 ru:{
-'nav.atlas':'Атлас','nav.day':'День','nav.world':'Мир','nav.football':'Футбол','nav.markets':'Рынки','nav.crashes':'Крахи','nav.crypto':'Крипто','nav.countries':'Страны','nav.learn':'Узнать','nav.recipes':'Рецепты',
+'nav.atlas':'Атлас','nav.day':'День','nav.world':'Мир','nav.football':'Футбол','nav.markets':'Рынки','nav.crashes':'Крахи','nav.crypto':'Крипто','nav.countries':'Страны','nav.learn':'Узнать','nav.recipes':'Рецепты','nav.celebs':'Звёзды',
 'home.h1':'Заголовки мира на одной карте','home.lede':'Светящиеся точки — места сегодняшних событий. Цвет показывает самую обсуждаемую там тему. Обновлено {t}; заголовки за последние {h} ч.',
 'home.linkfx':'Графики валют и индикаторы →','home.linkcrypto':'Все данные крипто →','home.moretopic':'Все заголовки: {t} →','home.nostories':'В этом разделе пока нет новостей.',
 'layers.all':'Все слои','btn.near':'Рядом со мной','btn.rand':'Сюрприз','btn.reset':'Сбросить вид',

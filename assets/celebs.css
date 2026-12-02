@@ -1,0 +1,21 @@
+.ccard{display:flex;gap:12px;align-items:center}
+.ccard h3{margin:0 0 4px;font-size:16.5px}
+.ccard .rmeta{display:block}
+.cpic{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none;background:var(--p)}
+.cnop{display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;color:var(--world);border:1px solid var(--ln)}
+.chead{display:flex;gap:16px;align-items:center;margin:8px 0 14px}
+.chead .cpic{width:120px;height:120px}
+.cfil{display:flex;gap:8px;margin:0 0 14px}
+.cfil button{background:var(--p);border:1px solid var(--ln);color:var(--mu);border-radius:20px;padding:5px 14px;font-size:13.5px;cursor:pointer}
+.cfil button.on{color:var(--tx);border-color:var(--world)}
+.cbtn{display:inline-block;background:var(--world);color:#06101f;border-radius:12px;padding:9px 16px;font-weight:700;text-decoration:none;font-size:14.5px;margin-bottom:14px}
+.cfacts{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0 0 14px}
+.cfacts dt{color:var(--mu);font-size:13.5px}
+.cfacts dd{margin:0;font-size:15px}
+.ccredit,.cnote{color:var(--mu);font-size:12.5px;line-height:1.6;margin:8px 0}
+.ccredit a{color:var(--world)}
+.cyear{list-style:none;padding:0;margin:0;columns:2;column-gap:20px}
+.cyear li{padding:5px 0;border-bottom:1px solid var(--ln);font-size:14px;break-inside:avoid}
+.cyear li a{color:var(--tx);text-decoration:none}
+.cyear li span{color:var(--mu);font-size:12.5px;margin-inline-start:6px}
+@media(max-width:520px){.cyear{columns:1}}

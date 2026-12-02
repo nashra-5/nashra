@@ -1,0 +1,1670 @@
+{
+ "people": [
+  {
+   "slug": "mohamed-salah",
+   "qid": "Q1354960",
+   "group": "arab",
+   "field": "football",
+   "name": {
+    "ar": "محمد صلاح",
+    "en": "Mohamed Salah"
+   },
+   "role": {
+    "ar": "لاعب كرة قدم",
+    "en": "Footballer"
+   },
+   "bio": {
+    "ar": "مهاجم مصري برز في روما ثم ليفربول، وهو من أهم هدافي الدوري الإنجليزي في تاريخه الحديث ومن أشهر الوجوه الرياضية في العالم العربي.",
+    "en": "An Egyptian forward who rose through Roma and then Liverpool. He is one of the Premier League's leading scorers of the modern era and one of the best known sports figures in the Arab world."
+   },
+   "birth": "1992-06-15",
+   "death": null,
+   "place": {
+    "en": "Nagrig",
+    "ar": "نجريج"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "mohamed-salah.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "amr-diab",
+   "qid": "Q477461",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "عمرو دياب",
+    "en": "Amr Diab"
+   },
+   "role": {
+    "ar": "مغني وملحن",
+    "en": "Singer and composer"
+   },
+   "bio": {
+    "ar": "مغني مصري يُعد من رواد الموسيقى الشبابية العربية منذ الثمانينيات، وله جمهور واسع في مصر والعالم العربي وأوروبا.",
+    "en": "An Egyptian singer seen as a pioneer of Arab pop since the 1980s, with a wide audience across Egypt, the Arab world and Europe."
+   },
+   "birth": "1961-10-11",
+   "death": null,
+   "place": {
+    "en": "Port Said",
+    "ar": "بورسعيد"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "amr-diab.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Muhammed Rafaat",
+    "page": "https://commons.wikimedia.org/wiki/File:Amr_Diab_With_World_Music_Awards.jpg"
+   }
+  },
+  {
+   "slug": "umm-kulthum",
+   "qid": "Q1110560",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "أم كلثوم",
+    "en": "Umm Kulthum"
+   },
+   "role": {
+    "ar": "مطربة",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مطربة مصرية لُقبت بكوكب الشرق، ارتبط اسمها بحفلات الخميس الشهرية الإذاعية، وتُعد من أكثر الأصوات تأثيرًا في تاريخ الغناء العربي.",
+    "en": "An Egyptian singer known as the Star of the East. Her monthly Thursday radio concerts became a cultural event, and she is among the most influential voices in Arabic music."
+   },
+   "birth": "1898-12-31",
+   "death": "1975-02-03",
+   "place": {
+    "en": "Tamayy Elzahayra",
+    "ar": "طماي الزهايرة"
+   },
+   "country": {
+    "en": "Khedivate of Egypt",
+    "ar": "الخديوية المصرية"
+   },
+   "photo": {
+    "file": "umm-kulthum.jpg",
+    "license": "Public domain",
+    "author": "Production company",
+    "page": "https://commons.wikimedia.org/wiki/File:Umm_Kulthum_as_Fatimah.jpg"
+   }
+  },
+  {
+   "slug": "fairuz",
+   "qid": "Q3247658",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "فيروز",
+    "en": "Fairuz"
+   },
+   "role": {
+    "ar": "مطربة",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مطربة لبنانية ارتبط صوتها بالصباح العربي وبأعمال الأخوين رحباني، وهي من أبرز رموز الغناء في لبنان والمنطقة.",
+    "en": "A Lebanese singer whose voice is tied to Arab mornings and to the works of the Rahbani brothers. She is a leading symbol of song in Lebanon and the region."
+   },
+   "birth": "1935-11-21",
+   "death": null,
+   "place": {
+    "en": "Zuqaq al-Blat",
+    "ar": "زقاق البلاط"
+   },
+   "country": {
+    "en": "Lebanon",
+    "ar": "لبنان"
+   },
+   "photo": {
+    "file": "fairuz.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Wissam Chidiak",
+    "page": "https://commons.wikimedia.org/wiki/File:Fairuz_in_btd_concert_2001.jpg"
+   }
+  },
+  {
+   "slug": "omar-sharif",
+   "qid": "Q170515",
+   "group": "arab",
+   "field": "film",
+   "name": {
+    "ar": "عمر الشريف",
+    "en": "Omar Sharif"
+   },
+   "role": {
+    "ar": "ممثل",
+    "en": "Actor"
+   },
+   "bio": {
+    "ar": "ممثل مصري وصل إلى العالمية بفيلم لورانس العرب ثم دكتور جيفاجو، وكان من أشهر الممثلين العرب في السينما العالمية.",
+    "en": "An Egyptian actor who reached international fame with Lawrence of Arabia and Doctor Zhivago, and one of the best known Arab actors in world cinema."
+   },
+   "birth": "1932-04-10",
+   "death": "2015-07-11",
+   "place": {
+    "en": "Alexandria",
+    "ar": "الإسكندرية"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "omar-sharif.jpg",
+    "license": "Public domain",
+    "author": "Photographer-Gene Weber, Seattle",
+    "page": "https://commons.wikimedia.org/wiki/File:Omar_Sharif_1963.JPG"
+   }
+  },
+  {
+   "slug": "adel-emam",
+   "qid": "Q353690",
+   "group": "arab",
+   "field": "film",
+   "name": {
+    "ar": "عادل إمام",
+    "en": "Adel Emam"
+   },
+   "role": {
+    "ar": "ممثل",
+    "en": "Actor"
+   },
+   "bio": {
+    "ar": "ممثل كوميدي مصري قدّم عشرات الأفلام والمسرحيات منذ الستينيات، ويُعد من أكثر نجوم الكوميديا شهرة في العالم العربي.",
+    "en": "An Egyptian comedy actor with dozens of films and plays since the 1960s, and one of the most famous comedy stars in the Arab world."
+   },
+   "birth": "1940-05-17",
+   "death": null,
+   "place": {
+    "en": "Mansoura",
+    "ar": "المنصورة"
+   },
+   "country": {
+    "en": "Kingdom of Egypt",
+    "ar": "المملكة المصرية"
+   },
+   "photo": {
+    "file": "adel-emam.jpg",
+    "license": "CC BY 2.0",
+    "author": "Adel Imam 2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Adel_Imam_2009_cropped.jpg"
+   }
+  },
+  {
+   "slug": "tamer-hosny",
+   "qid": "Q1391164",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "تامر حسني",
+    "en": "Tamer Hosny"
+   },
+   "role": {
+    "ar": "مغني وممثل",
+    "en": "Singer and actor"
+   },
+   "bio": {
+    "ar": "مغني وممثل مصري جمع بين الغناء والتمثيل والإخراج، وله جمهور كبير بين الشباب في مصر والعالم العربي.",
+    "en": "An Egyptian singer and actor who also writes and directs, with a large young audience in Egypt and across the Arab world."
+   },
+   "birth": "1977-08-16",
+   "death": null,
+   "place": {
+    "en": "Al Ahram",
+    "ar": "الهرم"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "tamer-hosny.jpg",
+    "license": "CC BY 3.0",
+    "author": "Benchmark ksa",
+    "page": "https://commons.wikimedia.org/wiki/File:Tamer_Hosny%27s_NYE_Concert_(2025)_(cropped).png"
+   }
+  },
+  {
+   "slug": "nancy-ajram",
+   "qid": "Q774155",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "نانسي عجرم",
+    "en": "Nancy Ajram"
+   },
+   "role": {
+    "ar": "مغنية",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغنية لبنانية من أنجح فناني البوب العربي، وتشتهر أيضًا بأغاني الأطفال وبظهورها كعضو لجنة تحكيم في برامج المواهب.",
+    "en": "A Lebanese singer and one of the most successful Arab pop artists, also known for children's songs and for judging talent shows."
+   },
+   "birth": "1983-05-16",
+   "death": null,
+   "place": {
+    "en": "Ashrafieh",
+    "ar": "الأشرفية"
+   },
+   "country": {
+    "en": "Lebanon",
+    "ar": "لبنان"
+   },
+   "photo": {
+    "file": "nancy-ajram.jpg",
+    "license": "CC BY 2.0",
+    "author": "Diana Farroukh",
+    "page": "https://commons.wikimedia.org/wiki/File:Nancy_Ajram_signing_ceremony.jpg"
+   }
+  },
+  {
+   "slug": "elissa",
+   "qid": "Q1118831",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "إليسا",
+    "en": "Elissa"
+   },
+   "role": {
+    "ar": "مغنية",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغنية لبنانية معروفة بأغاني الحب الهادئة، وحققت شهرة واسعة في العالم العربي منذ أواخر التسعينيات.",
+    "en": "A Lebanese singer known for romantic ballads, who gained wide fame across the Arab world from the late 1990s."
+   },
+   "birth": "1971-10-27",
+   "death": null,
+   "place": {
+    "en": "Deir Al-Ahmar",
+    "ar": "دير الأحمر"
+   },
+   "country": {
+    "en": "Lebanon",
+    "ar": "لبنان"
+   },
+   "photo": {
+    "file": "elissa.jpg",
+    "license": "CC BY 3.0",
+    "author": "listenarabic.com",
+    "page": "https://commons.wikimedia.org/wiki/File:Elissa_-_August_24,_2012_(2).jpg"
+   }
+  },
+  {
+   "slug": "kadim-al-sahir",
+   "qid": "Q1362223",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "كاظم الساهر",
+    "en": "Kadim Al Sahir"
+   },
+   "role": {
+    "ar": "مغني وملحن",
+    "en": "Singer and composer"
+   },
+   "bio": {
+    "ar": "مغني وملحن عراقي يُلقّب بقيصر الأغنية العربية، ويُعرف بتعاونه مع شعراء كبار وبحفلاته الكبيرة في العالم العربي وأوروبا.",
+    "en": "An Iraqi singer and composer nicknamed the Caesar of Arabic Song, known for working with major poets and for large concerts in the Arab world and Europe."
+   },
+   "birth": "1957-09-12",
+   "death": null,
+   "place": {
+    "en": "Mosul",
+    "ar": "الموصل"
+   },
+   "country": {
+    "en": "Iraq",
+    "ar": "العراق"
+   },
+   "photo": {
+    "file": "kadim-al-sahir.jpg",
+    "license": "Public domain",
+    "author": "Original uploader was Y.Momani at en.wikipedia",
+    "page": "https://commons.wikimedia.org/wiki/File:Kazem_Main.jpg"
+   }
+  },
+  {
+   "slug": "ahmed-zewail",
+   "qid": "Q106624",
+   "group": "arab",
+   "field": "science",
+   "name": {
+    "ar": "أحمد زويل",
+    "en": "Ahmed Zewail"
+   },
+   "role": {
+    "ar": "عالم كيمياء",
+    "en": "Chemist"
+   },
+   "bio": {
+    "ar": "عالم كيمياء مصري أمريكي حصل على جائزة نوبل في الكيمياء عام 1999 عن أبحاثه في كيمياء الفيمتو التي تدرس التفاعلات الكيميائية بسرعات فائقة.",
+    "en": "An Egyptian-American chemist who won the 1999 Nobel Prize in Chemistry for his work in femtochemistry, which studies chemical reactions at extremely short time scales."
+   },
+   "birth": "1946-02-26",
+   "death": "2016-08-02",
+   "place": {
+    "en": "Damanhur",
+    "ar": "دمنهور"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "ahmed-zewail.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Douglas A. Lockard",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahmed_Zewail_HD2009_Othmer_Gold_Medal_portrait.JPG"
+   }
+  },
+  {
+   "slug": "naguib-mahfouz",
+   "qid": "Q7176",
+   "group": "arab",
+   "field": "lit",
+   "name": {
+    "ar": "نجيب محفوظ",
+    "en": "Naguib Mahfouz"
+   },
+   "role": {
+    "ar": "روائي",
+    "en": "Novelist"
+   },
+   "bio": {
+    "ar": "روائي مصري وأول عربي يفوز بجائزة نوبل في الأدب عام 1988، اشتهر بالثلاثية وبروايات تصور الحياة في أحياء القاهرة.",
+    "en": "An Egyptian novelist and the first Arab writer to win the Nobel Prize in Literature, in 1988. He is known for the Cairo Trilogy and for novels about life in the city's districts."
+   },
+   "birth": "1911-12-11",
+   "death": "2006-08-30",
+   "place": {
+    "en": "Al-Jamāliyah",
+    "ar": "الجمالية"
+   },
+   "country": {
+    "en": "Khedivate of Egypt",
+    "ar": "الخديوية المصرية"
+   },
+   "photo": {
+    "file": "naguib-mahfouz.jpg",
+    "license": "Public domain",
+    "author": "Unknown authorUnknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Naguib_Mahfouz_HR.jpg"
+   }
+  },
+  {
+   "slug": "ahmed-helmy",
+   "qid": "Q591801",
+   "group": "arab",
+   "field": "film",
+   "name": {
+    "ar": "أحمد حلمي",
+    "en": "Ahmed Helmy"
+   },
+   "role": {
+    "ar": "ممثل",
+    "en": "Actor"
+   },
+   "bio": {
+    "ar": "ممثل مصري من أبرز نجوم الكوميديا في جيله، قدّم أفلامًا ناجحة منذ نهاية التسعينيات وله حضور واسع على الشاشة.",
+    "en": "An Egyptian actor and one of the leading comedy stars of his generation, with successful films since the late 1990s."
+   },
+   "birth": "1969-11-18",
+   "death": null,
+   "place": {
+    "en": "Benha",
+    "ar": "بنها"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "ahmed-helmy.jpg",
+    "license": "CC BY 3.0",
+    "author": "ElFagr News",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahmed_Helmy_in_Sawiris_2018.jpg"
+   }
+  },
+  {
+   "slug": "mona-zaki",
+   "qid": "Q4120263",
+   "group": "arab",
+   "field": "film",
+   "name": {
+    "ar": "منى زكي",
+    "en": "Mona Zaki"
+   },
+   "role": {
+    "ar": "ممثلة",
+    "en": "Actress"
+   },
+   "bio": {
+    "ar": "ممثلة مصرية قدمت أدوارًا في السينما والدراما التلفزيونية، وحازت جوائز عن أعمالها.",
+    "en": "An Egyptian actress with roles in cinema and television drama, who has won awards for her work."
+   },
+   "birth": "1976-11-18",
+   "death": null,
+   "place": {
+    "en": "Cairo",
+    "ar": "القاهرة"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "mona-zaki.jpg",
+    "license": "CC BY 3.0",
+    "author": "Akhbar El yom TV",
+    "page": "https://commons.wikimedia.org/wiki/File:Mona_Zaki_2015.jpg"
+   }
+  },
+  {
+   "slug": "karim-benzema",
+   "qid": "Q1912",
+   "group": "world",
+   "field": "football",
+   "name": {
+    "ar": "كريم بنزيما",
+    "en": "Karim Benzema"
+   },
+   "role": {
+    "ar": "لاعب كرة قدم",
+    "en": "Footballer"
+   },
+   "bio": {
+    "ar": "مهاجم فرنسي من أصل جزائري، لعب سنوات طويلة مع ريال مدريد وفاز بالكرة الذهبية عام 2022.",
+    "en": "A French forward of Algerian descent who spent many years at Real Madrid and won the Ballon d'Or in 2022."
+   },
+   "birth": "1987-12-19",
+   "death": null,
+   "place": {
+    "en": "Lyon",
+    "ar": "ليون"
+   },
+   "country": {
+    "en": "France",
+    "ar": "فرنسا"
+   },
+   "photo": {
+    "file": "karim-benzema.jpg",
+    "license": "CC BY 3.0",
+    "author": "Real Madrid YouTube channel",
+    "page": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_during_an_interview_in_2021_(2)_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "riyad-mahrez",
+   "qid": "Q8338725",
+   "group": "arab",
+   "field": "football",
+   "name": {
+    "ar": "رياض محرز",
+    "en": "Riyad Mahrez"
+   },
+   "role": {
+    "ar": "لاعب كرة قدم",
+    "en": "Footballer"
+   },
+   "bio": {
+    "ar": "لاعب جزائري معروف بمهاراته في الجناح، وفاز بالدوري الإنجليزي مع ليستر سيتي وكان من نجوم منتخب الجزائر عند فوزه بكأس أمم أفريقيا 2019.",
+    "en": "An Algerian winger known for his dribbling. He won the Premier League with Leicester City and was a star player when Algeria won the 2019 Africa Cup of Nations."
+   },
+   "birth": "1991-02-21",
+   "death": null,
+   "place": {
+    "en": "Clichy",
+    "ar": "كليشي"
+   },
+   "country": {
+    "en": "Algeria",
+    "ar": "الجزائر"
+   },
+   "photo": {
+    "file": "riyad-mahrez.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Jeanpierrekepseu",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahrez_2021.jpg"
+   }
+  },
+  {
+   "slug": "achraf-hakimi",
+   "qid": "Q26932598",
+   "group": "arab",
+   "field": "football",
+   "name": {
+    "ar": "أشرف حكيمي",
+    "en": "Achraf Hakimi"
+   },
+   "role": {
+    "ar": "لاعب كرة قدم",
+    "en": "Footballer"
+   },
+   "bio": {
+    "ar": "مدافع مغربي من أسرع اللاعبين في مركزه، وكان من أبرز لاعبي منتخب المغرب في كأس العالم 2022.",
+    "en": "A Moroccan defender and one of the fastest players in his position, and a key player for Morocco at the 2022 World Cup."
+   },
+   "birth": "1998-11-04",
+   "death": null,
+   "place": {
+    "en": "Madrid",
+    "ar": "مدريد"
+   },
+   "country": {
+    "en": "Spain",
+    "ar": "إسبانيا"
+   },
+   "photo": {
+    "file": "achraf-hakimi.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "page": "https://commons.wikimedia.org/wiki/File:Achraf_Hakimi_Morocco_v_Norway_7_June_2026-16.jpg"
+   }
+  },
+  {
+   "slug": "sherine-abdel-wahab",
+   "qid": "Q3183321",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "شيرين عبد الوهاب",
+    "en": "Sherine Abdel-Wahab"
+   },
+   "role": {
+    "ar": "مغنية",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغنية مصرية معروفة بصوتها القوي وأغانيها الشعبية والعاطفية، ولها حضور واسع في الحفلات والبرامج الغنائية.",
+    "en": "An Egyptian singer known for her powerful voice and for popular and romantic songs, with a wide presence in concerts and music shows."
+   },
+   "birth": "1980-10-08",
+   "death": null,
+   "place": {
+    "en": "Cairo",
+    "ar": "القاهرة"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "sherine-abdel-wahab.jpg",
+    "license": "CC BY 3.0",
+    "author": "Arab Idol",
+    "page": "https://commons.wikimedia.org/wiki/File:%D8%B4%D9%8A%D8%B1%D9%8A%D9%86.jpg"
+   }
+  },
+  {
+   "slug": "angham",
+   "qid": "Q2380190",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "أنغام",
+    "en": "Angham"
+   },
+   "role": {
+    "ar": "مطربة",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مطربة مصرية بدأت صغيرة وأصبحت من الأصوات المعروفة في الأغنية العربية، وتشتهر بحفلاتها الكبيرة.",
+    "en": "An Egyptian singer who started young and became one of the well known voices in Arabic song, famous for her large concerts."
+   },
+   "birth": "1972-01-19",
+   "death": null,
+   "place": {
+    "en": "Alexandri",
+    "ar": null
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "angham.jpg",
+    "license": "CC0",
+    "author": "Smartgeek",
+    "page": "https://commons.wikimedia.org/wiki/File:Angham_%D8%A7%D9%86%D8%BA%D8%A7%D9%85.jpg"
+   }
+  },
+  {
+   "slug": "wael-kfoury",
+   "qid": "Q1117206",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "وائل كفوري",
+    "en": "Wael Kfoury"
+   },
+   "role": {
+    "ar": "مغني",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغني لبناني معروف بأغانيه العاطفية وحفلاته في المهرجانات العربية.",
+    "en": "A Lebanese singer known for romantic songs and for concerts at Arab festivals."
+   },
+   "birth": "1974-09-14",
+   "death": null,
+   "place": {
+    "en": "Zahlé",
+    "ar": "زحلة"
+   },
+   "country": {
+    "en": "Lebanon",
+    "ar": "لبنان"
+   },
+   "photo": {
+    "file": "wael-kfoury.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "listenarabic.com",
+    "page": "https://commons.wikimedia.org/wiki/File:Wael_Kfoury_in_Al_Bustan_Rotana_Hotel,_Dubai.jpg"
+   }
+  },
+  {
+   "slug": "haifa-wehbe",
+   "qid": "Q651785",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "هيفاء وهبي",
+    "en": "Haifa Wehbe"
+   },
+   "role": {
+    "ar": "مغنية وممثلة",
+    "en": "Singer and actress"
+   },
+   "bio": {
+    "ar": "مغنية وممثلة لبنانية صاحبة حضور كبير في الأغنية والدراما والإعلانات منذ بداية الألفية.",
+    "en": "A Lebanese singer and actress with a big presence in music, drama and advertising since the early 2000s."
+   },
+   "birth": "1972-03-10",
+   "death": null,
+   "place": {
+    "en": "Mahrouna",
+    "ar": "محرونة"
+   },
+   "country": {
+    "en": "Lebanon",
+    "ar": "لبنان"
+   },
+   "photo": {
+    "file": "haifa-wehbe.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Sandra Nohra",
+    "page": "https://commons.wikimedia.org/wiki/File:Haifa_Wehbe_2016_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "hussain-al-jassmi",
+   "qid": "Q8536372",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "حسين الجسمي",
+    "en": "Hussain Al Jassmi"
+   },
+   "role": {
+    "ar": "مغني",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغني إماراتي معروف بأغانيه الوطنية والعاطفية، وشارك في حفلات رسمية كبرى في العالم العربي.",
+    "en": "An Emirati singer known for national and romantic songs, who has performed at major official events in the Arab world."
+   },
+   "birth": "1979-08-25",
+   "death": null,
+   "place": {
+    "en": "Khor Fakkan",
+    "ar": "خورفكان"
+   },
+   "country": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات العربية المتحدة"
+   },
+   "photo": {
+    "file": "hussain-al-jassmi.jpg",
+    "license": "CC BY 3.0",
+    "author": "Benchmark ksa",
+    "page": "https://commons.wikimedia.org/wiki/File:Hussain_al-Jassmi,_Layali_Al_Qassim_concert,_Buraidah_-_Jan_15,_2020.jpg"
+   }
+  },
+  {
+   "slug": "mohammed-abdu",
+   "qid": "Q76796",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "محمد عبده",
+    "en": "Mohammed Abdu"
+   },
+   "role": {
+    "ar": "مغني",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغني سعودي يلقب بفنان العرب، ومن أبرز من حملوا الأغنية الخليجية إلى جمهور عربي واسع.",
+    "en": "A Saudi singer nicknamed the Artist of the Arabs, and one of the main figures who carried Gulf song to a wide Arab audience."
+   },
+   "birth": "1949-06-12",
+   "death": null,
+   "place": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "photo": {
+    "file": "mohammed-abdu.jpg",
+    "license": "CC BY 2.0",
+    "author": "yahaycouture.com",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohammed_Abdu.jpg"
+   }
+  },
+  {
+   "slug": "ahmed-mekky",
+   "qid": "Q4164801",
+   "group": "arab",
+   "field": "film",
+   "name": {
+    "ar": "أحمد مكي",
+    "en": "Ahmed Mekky"
+   },
+   "role": {
+    "ar": "ممثل ومخرج",
+    "en": "Actor and director"
+   },
+   "bio": {
+    "ar": "ممثل مصري يكتب ويخرج ويغني الراب، وحقق شهرة بأعمال كوميدية في السينما والتلفزيون.",
+    "en": "An Egyptian actor who also writes, directs and raps, known for comedy work in cinema and television."
+   },
+   "birth": "1980-06-19",
+   "death": null,
+   "place": {
+    "en": "Oran",
+    "ar": "وهران"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "ahmed-mekky.jpg",
+    "license": "CC BY 3.0",
+    "author": "ElFagr News",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahmed_Mekky_2017.jpg"
+   }
+  },
+  {
+   "slug": "mohamed-hamaki",
+   "qid": "Q4120181",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "محمد حماقي",
+    "en": "Mohamed Hamaki"
+   },
+   "role": {
+    "ar": "مغني",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغني مصري من نجوم البوب العربي في العقدين الأخيرين، له أغان ناجحة وحفلات واسعة.",
+    "en": "An Egyptian singer and one of Arab pop's stars over the last two decades, with successful songs and large concerts."
+   },
+   "birth": "1975-11-04",
+   "death": null,
+   "place": {
+    "en": "Cairo",
+    "ar": "القاهرة"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "mohamed-hamaki.jpg",
+    "license": "CC BY 3.0",
+    "author": "Lalla plus",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohamed_Hamaki_2.jpg"
+   }
+  },
+  {
+   "slug": "mohamed-henedy",
+   "qid": "Q4166476",
+   "group": "arab",
+   "field": "film",
+   "name": {
+    "ar": "محمد هنيدي",
+    "en": "Mohamed Henedy"
+   },
+   "role": {
+    "ar": "ممثل",
+    "en": "Actor"
+   },
+   "bio": {
+    "ar": "ممثل مصري ارتبط اسمه بموجة الكوميديا الجديدة في السينما المصرية بعد فيلم إسماعيلية رايح جاي.",
+    "en": "An Egyptian actor tied to the new wave of Egyptian film comedy after the film Ismailia Rayeh Gayy."
+   },
+   "birth": "1965-02-01",
+   "death": null,
+   "place": {
+    "en": "Imbabah",
+    "ar": "إمبابة"
+   },
+   "country": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
+   "photo": {
+    "file": "mohamed-henedy.jpg",
+    "license": "CC BY 3.0",
+    "author": "Riyadh Season",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohamed_Henedy.png"
+   }
+  },
+  {
+   "slug": "hend-sabry",
+   "qid": "Q432780",
+   "group": "arab",
+   "field": "film",
+   "name": {
+    "ar": "هند صبري",
+    "en": "Hend Sabry"
+   },
+   "role": {
+    "ar": "ممثلة",
+    "en": "Actress"
+   },
+   "bio": {
+    "ar": "ممثلة تونسية نجحت في السينما والدراما المصرية والعربية، وعملت سفيرة للنوايا الحسنة في الأمم المتحدة.",
+    "en": "A Tunisian actress successful in Egyptian and Arab cinema and drama, who has also served as a UN goodwill ambassador."
+   },
+   "birth": "1979-11-20",
+   "death": null,
+   "place": {
+    "en": "Kebili Governorate",
+    "ar": "ولاية قبلي"
+   },
+   "country": {
+    "en": "Tunisia",
+    "ar": "تونس"
+   },
+   "photo": {
+    "file": "hend-sabry.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Nizar Chaari",
+    "page": "https://commons.wikimedia.org/wiki/File:Couv-Tunivisions_Juin_2011.jpg"
+   }
+  },
+  {
+   "slug": "yasmine-sabri",
+   "qid": "Q23907966",
+   "group": "arab",
+   "field": "film",
+   "name": {
+    "ar": "ياسمين صبري",
+    "en": "Yasmine Sabri"
+   },
+   "role": {
+    "ar": "ممثلة",
+    "en": "Actress"
+   },
+   "bio": {
+    "ar": "ممثلة مصرية ظهرت في أعمال سينمائية وتلفزيونية خلال السنوات الأخيرة.",
+    "en": "An Egyptian actress who has appeared in film and television work in recent years."
+   },
+   "birth": "1988-01-21",
+   "death": null,
+   "place": {
+    "en": "Alexandria",
+    "ar": "الإسكندرية"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "yasmine-sabri.jpg",
+    "license": "CC BY 3.0",
+    "author": "MOHAMED FAWZY FILM",
+    "page": "https://commons.wikimedia.org/wiki/File:Yasmine_Sabri_2015.jpg"
+   }
+  },
+  {
+   "slug": "mohamed-mounir",
+   "qid": "Q571707",
+   "group": "arab",
+   "field": "music",
+   "name": {
+    "ar": "محمد منير",
+    "en": "Mohamed Mounir"
+   },
+   "role": {
+    "ar": "مغني وممثل",
+    "en": "Singer and actor"
+   },
+   "bio": {
+    "ar": "مغني مصري من أصل نوبي يلقب بالكينج، اشتهر بأغان تمزج الموسيقى الشرقية بالروك والجاز.",
+    "en": "An Egyptian singer of Nubian origin nicknamed the King, known for songs that blend Arab music with rock and jazz."
+   },
+   "birth": "1954-10-10",
+   "death": null,
+   "place": {
+    "en": "Aswan",
+    "ar": "أسوان"
+   },
+   "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+   },
+   "photo": {
+    "file": "mohamed-mounir.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Euku",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohamed_Mounir,_b.jpg"
+   }
+  },
+  {
+   "slug": "cristiano-ronaldo",
+   "qid": "Q11571",
+   "group": "world",
+   "field": "football",
+   "name": {
+    "ar": "كريستيانو رونالدو",
+    "en": "Cristiano Ronaldo"
+   },
+   "role": {
+    "ar": "لاعب كرة قدم",
+    "en": "Footballer"
+   },
+   "bio": {
+    "ar": "مهاجم برتغالي لعب في سبورتينغ لشبونة ومانشستر يونايتد وريال مدريد ويوفنتوس والنصر، وهو من أكثر اللاعبين تسجيلًا للأهداف في التاريخ.",
+    "en": "A Portuguese forward who has played for Sporting CP, Manchester United, Real Madrid, Juventus and Al Nassr, and one of the highest scorers in football history."
+   },
+   "birth": "1985-02-05",
+   "death": null,
+   "place": {
+    "en": "Funchal",
+    "ar": "فُنْشال"
+   },
+   "country": {
+    "en": "Portugal",
+    "ar": "البرتغال"
+   },
+   "photo": {
+    "file": "cristiano-ronaldo.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "page": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "lionel-messi",
+   "qid": "Q615",
+   "group": "world",
+   "field": "football",
+   "name": {
+    "ar": "ليونيل ميسي",
+    "en": "Lionel Messi"
+   },
+   "role": {
+    "ar": "لاعب كرة قدم",
+    "en": "Footballer"
+   },
+   "bio": {
+    "ar": "مهاجم أرجنتيني قضى معظم مسيرته في برشلونة، وقاد الأرجنتين للفوز بكأس العالم 2022 وفاز بالكرة الذهبية ثماني مرات.",
+    "en": "An Argentine forward who spent most of his career at Barcelona, led Argentina to the 2022 World Cup, and has won the Ballon d'Or eight times."
+   },
+   "birth": "1987-06-24",
+   "death": null,
+   "place": {
+    "en": "Rosario",
+    "ar": "روساريو"
+   },
+   "country": {
+    "en": "Argentina",
+    "ar": "الأرجنتين"
+   },
+   "photo": {
+    "file": "lionel-messi.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+   }
+  },
+  {
+   "slug": "leonardo-dicaprio",
+   "qid": "Q38111",
+   "group": "world",
+   "field": "film",
+   "name": {
+    "ar": "ليوناردو دي كابريو",
+    "en": "Leonardo DiCaprio"
+   },
+   "role": {
+    "ar": "ممثل",
+    "en": "Actor"
+   },
+   "bio": {
+    "ar": "ممثل أمريكي اشتهر بأفلام مثل تايتانيك وإنسبشن، وفاز بجائزة أوسكار أفضل ممثل عن فيلم ذا ريفينانت.",
+    "en": "An American actor known for films such as Titanic and Inception, who won the Best Actor Oscar for The Revenant."
+   },
+   "birth": "1974-11-11",
+   "death": null,
+   "place": {
+    "en": "Los Angeles",
+    "ar": "لوس أنجلوس"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "leonardo-dicaprio.jpg",
+    "license": "CC BY 4.0",
+    "author": "Raph_PH",
+    "page": "https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_-_BFI_Southbank_3_(crop).jpg"
+   }
+  },
+  {
+   "slug": "brad-pitt",
+   "qid": "Q35332",
+   "group": "world",
+   "field": "film",
+   "name": {
+    "ar": "براد بيت",
+    "en": "Brad Pitt"
+   },
+   "role": {
+    "ar": "ممثل ومنتج",
+    "en": "Actor and producer"
+   },
+   "bio": {
+    "ar": "ممثل ومنتج أمريكي ظهر في أفلام مثل نادي القتال وماني بول، وفاز بجائزة أوسكار أفضل ممثل مساعد.",
+    "en": "An American actor and producer who appeared in films such as Fight Club and Moneyball, and won an Oscar for Best Supporting Actor."
+   },
+   "birth": "1963-12-18",
+   "death": null,
+   "place": {
+    "en": "Shawnee",
+    "ar": "شوني"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "brad-pitt.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Toglenn",
+    "page": "https://commons.wikimedia.org/wiki/File:Brad_Pitt_2019_by_Glenn_Francis.jpg"
+   }
+  },
+  {
+   "slug": "tom-cruise",
+   "qid": "Q37079",
+   "group": "world",
+   "field": "film",
+   "name": {
+    "ar": "توم كروز",
+    "en": "Tom Cruise"
+   },
+   "role": {
+    "ar": "ممثل ومنتج",
+    "en": "Actor and producer"
+   },
+   "bio": {
+    "ar": "ممثل ومنتج أمريكي معروف ببطولة سلسلة المهمة المستحيلة وتنفيذه كثيرًا من المشاهد الخطرة بنفسه.",
+    "en": "An American actor and producer known for the Mission: Impossible series and for performing many of his own stunts."
+   },
+   "birth": "1962-07-03",
+   "death": null,
+   "place": {
+    "en": "Syracuse",
+    "ar": "سيراكيوز"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "tom-cruise.jpg",
+    "license": "CC BY 4.0",
+    "author": "Kevin Paul",
+    "page": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg"
+   }
+  },
+  {
+   "slug": "taylor-swift",
+   "qid": "Q26876",
+   "group": "world",
+   "field": "music",
+   "name": {
+    "ar": "تايلور سويفت",
+    "en": "Taylor Swift"
+   },
+   "role": {
+    "ar": "مغنية وكاتبة أغاني",
+    "en": "Singer-songwriter"
+   },
+   "bio": {
+    "ar": "مغنية وكاتبة أغاني أمريكية بدأت بموسيقى الكانتري ثم انتقلت إلى البوب، وتُعد من أكثر الفنانين مبيعًا في العالم.",
+    "en": "An American singer-songwriter who started in country music and moved to pop, and one of the best selling artists in the world."
+   },
+   "birth": "1989-12-13",
+   "death": null,
+   "place": {
+    "en": "West Reading",
+    "ar": null
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "taylor-swift.jpg",
+    "license": "CC BY 3.0",
+    "author": "iHeartRadioCA",
+    "page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png"
+   }
+  },
+  {
+   "slug": "beyonce",
+   "qid": "Q36153",
+   "group": "world",
+   "field": "music",
+   "name": {
+    "ar": "بيونسيه",
+    "en": "Beyoncé"
+   },
+   "role": {
+    "ar": "مغنية",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغنية أمريكية بدأت مع فرقة ديستنيز تشايلد ثم نجحت كفنانة منفردة، وفازت بعدد قياسي من جوائز غرامي.",
+    "en": "An American singer who began with Destiny's Child and then succeeded as a solo artist, winning a record number of Grammy Awards."
+   },
+   "birth": "1981-09-04",
+   "death": null,
+   "place": {
+    "en": "Houston",
+    "ar": "هيوستن"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "beyonce.jpg",
+    "license": "CC BY 2.0",
+    "author": "Raph_PH",
+    "page": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg"
+   }
+  },
+  {
+   "slug": "rihanna",
+   "qid": "Q36844",
+   "group": "world",
+   "field": "music",
+   "name": {
+    "ar": "ريانا",
+    "en": "Rihanna"
+   },
+   "role": {
+    "ar": "مغنية ورائدة أعمال",
+    "en": "Singer and businesswoman"
+   },
+   "bio": {
+    "ar": "مغنية من باربادوس حققت نجاحًا عالميًا في البوب والآر أند بي، وأسست علامات تجارية للتجميل والأزياء.",
+    "en": "A singer from Barbados with worldwide success in pop and R&B, who also built beauty and fashion brands."
+   },
+   "birth": "1988-02-20",
+   "death": null,
+   "place": {
+    "en": "Saint Michael",
+    "ar": "أبرشية سانت مايكل"
+   },
+   "country": {
+    "en": "Barbados",
+    "ar": "باربادوس"
+   },
+   "photo": {
+    "file": "rihanna.jpg",
+    "license": "Public domain",
+    "author": "U.S. Embassy Bridgetown",
+    "page": "https://commons.wikimedia.org/wiki/File:Rihanna_visits_U.S._Embassy_in_Barbados_2024_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "dwayne-johnson",
+   "qid": "Q10738",
+   "group": "world",
+   "field": "film",
+   "name": {
+    "ar": "دواين جونسون",
+    "en": "Dwayne Johnson"
+   },
+   "role": {
+    "ar": "ممثل ومصارع سابق",
+    "en": "Actor and former wrestler"
+   },
+   "bio": {
+    "ar": "ممثل أمريكي اشتهر أولًا في المصارعة المحترفة، ثم صار من أعلى الممثلين أجرًا في أفلام الحركة والمغامرات.",
+    "en": "An American actor who first became famous in professional wrestling, then turned into one of the highest paid stars in action and adventure films."
+   },
+   "birth": "1972-05-02",
+   "death": null,
+   "place": {
+    "en": "Hayward",
+    "ar": "هايوارد"
+   },
+   "country": {
+    "en": "Canada",
+    "ar": "كندا"
+   },
+   "photo": {
+    "file": "dwayne-johnson.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Harald Krichel",
+    "page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1809_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "will-smith",
+   "qid": "Q40096",
+   "group": "world",
+   "field": "film",
+   "name": {
+    "ar": "ويل سميث",
+    "en": "Will Smith"
+   },
+   "role": {
+    "ar": "ممثل ومغني راب",
+    "en": "Actor and rapper"
+   },
+   "bio": {
+    "ar": "ممثل أمريكي بدأ بالراب والمسلسل الكوميدي The Fresh Prince of Bel-Air، ثم نجح في أفلام مثل رجال بلاك وأنا أسطورة.",
+    "en": "An American actor who started with rap and the sitcom The Fresh Prince of Bel-Air, then starred in films such as Men in Black and I Am Legend."
+   },
+   "birth": "1968-09-25",
+   "death": null,
+   "place": {
+    "en": "Philadelphia",
+    "ar": "فيلادلفيا"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "will-smith.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Gage Skidmore",
+    "page": "https://commons.wikimedia.org/wiki/File:Will_Smith_by_Gage_Skidmore_2.jpg"
+   }
+  },
+  {
+   "slug": "jennifer-lawrence",
+   "qid": "Q189490",
+   "group": "world",
+   "field": "film",
+   "name": {
+    "ar": "جينيفر لورانس",
+    "en": "Jennifer Lawrence"
+   },
+   "role": {
+    "ar": "ممثلة",
+    "en": "Actress"
+   },
+   "bio": {
+    "ar": "ممثلة أمريكية اشتهرت بدور كاتنيس في سلسلة ألعاب الجوع وفازت بجائزة أوسكار أفضل ممثلة عن فيلم Silver Linings Playbook.",
+    "en": "An American actress known for playing Katniss in The Hunger Games, who won the Best Actress Oscar for Silver Linings Playbook."
+   },
+   "birth": "1990-08-15",
+   "death": null,
+   "place": {
+    "en": "Indian Hills",
+    "ar": "إنديان هيلز"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "jennifer-lawrence.jpg",
+    "license": "CC BY 3.0",
+    "author": "Ciné Zooms 2",
+    "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg"
+   }
+  },
+  {
+   "slug": "angelina-jolie",
+   "qid": "Q13909",
+   "group": "world",
+   "field": "film",
+   "name": {
+    "ar": "أنجلينا جولي",
+    "en": "Angelina Jolie"
+   },
+   "role": {
+    "ar": "ممثلة ومخرجة",
+    "en": "Actress and director"
+   },
+   "bio": {
+    "ar": "ممثلة ومخرجة أمريكية فازت بجائزة أوسكار، وعملت أيضًا في العمل الإنساني مع الأمم المتحدة لشؤون اللاجئين.",
+    "en": "An American actress and director who won an Oscar and has also done humanitarian work with the UN refugee agency."
+   },
+   "birth": "1975-06-04",
+   "death": null,
+   "place": {
+    "en": "Los Angeles",
+    "ar": "لوس أنجلوس"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "angelina-jolie.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Harald Krichel",
+    "page": "https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "robert-downey-jr",
+   "qid": "Q165219",
+   "group": "world",
+   "field": "film",
+   "name": {
+    "ar": "روبرت داوني جونيور",
+    "en": "Robert Downey Jr."
+   },
+   "role": {
+    "ar": "ممثل",
+    "en": "Actor"
+   },
+   "bio": {
+    "ar": "ممثل أمريكي اشتهر بدور آيرون مان في أفلام مارفل، وفاز بجائزة أوسكار أفضل ممثل مساعد عن فيلم Oppenheimer.",
+    "en": "An American actor best known as Iron Man in the Marvel films, who won the Best Supporting Actor Oscar for Oppenheimer."
+   },
+   "birth": "1965-04-04",
+   "death": null,
+   "place": {
+    "en": "Manhattan",
+    "ar": "مانهاتن"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "robert-downey-jr.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "PhilipRomano",
+    "page": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "kylian-mbappe",
+   "qid": "Q21621995",
+   "group": "world",
+   "field": "football",
+   "name": {
+    "ar": "كيليان مبابي",
+    "en": "Kylian Mbappé"
+   },
+   "role": {
+    "ar": "لاعب كرة قدم",
+    "en": "Footballer"
+   },
+   "bio": {
+    "ar": "مهاجم فرنسي معروف بسرعته الكبيرة، فاز بكأس العالم 2018 وسجل ثلاثية في نهائي 2022، ولعب لموناكو وباريس سان جيرمان وريال مدريد.",
+    "en": "A French forward known for his speed. He won the 2018 World Cup, scored a hat-trick in the 2022 final, and has played for Monaco, Paris Saint-Germain and Real Madrid."
+   },
+   "birth": "1998-12-20",
+   "death": null,
+   "place": {
+    "en": "Paris",
+    "ar": "باريس"
+   },
+   "country": {
+    "en": "France",
+    "ar": "فرنسا"
+   },
+   "photo": {
+    "file": "kylian-mbappe.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "page": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "neymar",
+   "qid": "Q142794",
+   "group": "world",
+   "field": "football",
+   "name": {
+    "ar": "نيمار",
+    "en": "Neymar"
+   },
+   "role": {
+    "ar": "لاعب كرة قدم",
+    "en": "Footballer"
+   },
+   "bio": {
+    "ar": "مهاجم برازيلي لعب لسانتوس وبرشلونة وباريس سان جيرمان والهلال، ويُعرف بمهاراته في المراوغة.",
+    "en": "A Brazilian forward who has played for Santos, Barcelona, Paris Saint-Germain and Al Hilal, known for his dribbling skills."
+   },
+   "birth": "1992-02-05",
+   "death": null,
+   "place": {
+    "en": "Mogi das Cruzes",
+    "ar": "موجي داس كروزيز"
+   },
+   "country": {
+    "en": "Brazil",
+    "ar": "البرازيل"
+   },
+   "photo": {
+    "file": "neymar.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "page": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg"
+   }
+  },
+  {
+   "slug": "shakira",
+   "qid": "Q34424",
+   "group": "world",
+   "field": "music",
+   "name": {
+    "ar": "شاكيرا",
+    "en": "Shakira"
+   },
+   "role": {
+    "ar": "مغنية",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغنية كولومبية غنت بالإسبانية والإنجليزية، واشتهرت بأغنية Waka Waka لكأس العالم 2010.",
+    "en": "A Colombian singer who sings in Spanish and English, known for Waka Waka, the 2010 World Cup song."
+   },
+   "birth": "1977-02-02",
+   "death": null,
+   "place": {
+    "en": "Barranquilla",
+    "ar": "بارانكيا"
+   },
+   "country": {
+    "en": "Spain",
+    "ar": "إسبانيا"
+   },
+   "photo": {
+    "file": "shakira.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Junta de Andalucía",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy,_03_(cropped)01.jpg"
+   }
+  },
+  {
+   "slug": "keanu-reeves",
+   "qid": "Q43416",
+   "group": "world",
+   "field": "film",
+   "name": {
+    "ar": "كيانو ريفز",
+    "en": "Keanu Reeves"
+   },
+   "role": {
+    "ar": "ممثل",
+    "en": "Actor"
+   },
+   "bio": {
+    "ar": "ممثل كندي معروف ببطولة سلسلتي ماتريكس وجون ويك.",
+    "en": "A Canadian actor known for starring in The Matrix and John Wick series."
+   },
+   "birth": "1964-09-02",
+   "death": null,
+   "place": {
+    "en": "Beirut",
+    "ar": "بيروت"
+   },
+   "country": {
+    "en": "Canada",
+    "ar": "كندا"
+   },
+   "photo": {
+    "file": "keanu-reeves.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Gabriel Hutchinson",
+    "page": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg"
+   }
+  },
+  {
+   "slug": "ed-sheeran",
+   "qid": "Q47447",
+   "group": "world",
+   "field": "music",
+   "name": {
+    "ar": "إد شيران",
+    "en": "Ed Sheeran"
+   },
+   "role": {
+    "ar": "مغني وكاتب أغاني",
+    "en": "Singer-songwriter"
+   },
+   "bio": {
+    "ar": "مغني وكاتب أغاني بريطاني اشتهر بأغان مثل Shape of You وPerfect، ويؤدي حفلاته غالبًا بالجيتار وحده.",
+    "en": "A British singer-songwriter known for songs such as Shape of You and Perfect, who often performs live with just a guitar."
+   },
+   "birth": "1991-02-17",
+   "death": null,
+   "place": {
+    "en": "Royal Halifax Infirmary",
+    "ar": null
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ar": "المملكة المتحدة"
+   },
+   "photo": {
+    "file": "ed-sheeran.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Harald Krichel",
+    "page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran-6886_(cropped).jpg"
+   }
+  },
+  {
+   "slug": "eminem",
+   "qid": "Q5608",
+   "group": "world",
+   "field": "music",
+   "name": {
+    "ar": "إمينيم",
+    "en": "Eminem"
+   },
+   "role": {
+    "ar": "مغني راب",
+    "en": "Rapper"
+   },
+   "bio": {
+    "ar": "مغني راب أمريكي من ديترويت من أكثر الفنانين مبيعًا في العالم، وفاز بجائزة أوسكار عن أغنية Lose Yourself.",
+    "en": "An American rapper from Detroit and one of the best selling artists in the world, who won an Oscar for the song Lose Yourself."
+   },
+   "birth": "1972-10-17",
+   "death": null,
+   "place": {
+    "en": "St. Joseph",
+    "ar": "سانت جوزيف"
+   },
+   "country": {
+    "en": "United States",
+    "ar": "الولايات المتحدة"
+   },
+   "photo": {
+    "file": "eminem.jpg",
+    "license": "CC0",
+    "author": "Brendan_linden",
+    "page": "https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg"
+   }
+  },
+  {
+   "slug": "adele",
+   "qid": "Q23215",
+   "group": "world",
+   "field": "music",
+   "name": {
+    "ar": "أديل",
+    "en": "Adele"
+   },
+   "role": {
+    "ar": "مغنية",
+    "en": "Singer"
+   },
+   "bio": {
+    "ar": "مغنية بريطانية معروفة بصوتها القوي وألبومات مثل 21 و25، وفازت بعدد كبير من جوائز غرامي.",
+    "en": "A British singer known for her powerful voice and for albums such as 21 and 25, who has won many Grammy Awards."
+   },
+   "birth": "1988-05-05",
+   "death": null,
+   "place": {
+    "en": "Tottenham",
+    "ar": "توتنهام"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ar": "المملكة المتحدة"
+   },
+   "photo": {
+    "file": "adele.jpg",
+    "license": "CC BY 2.0",
+    "author": "Marc E.",
+    "page": "https://commons.wikimedia.org/wiki/File:Adele_2016.jpg"
+   }
+  }
+ ]
+}
