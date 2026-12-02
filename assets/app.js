@@ -8,7 +8,7 @@ fix();window.WWfix=fix;
 var COL=D.colors;
 document.addEventListener('wwlang',function(){fix()});
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function storyRow(s,tag){return '<div class="row" style="--c:'+(COL[tag]||COL.world)+'"><span class="d"></span><div><a class="t" data-h="'+esc(s[0])+'" href="'+esc(s[1])+'" target="_blank" rel="nofollow noopener">'+esc(s[0])+'</a><span class="src"><u>'+esc(s[2])+'</u>'+(s[3]>1?' · '+esc(T_('src.count',{n:s[3]})):'')+' · <span data-ts="'+s[4]+'"></span></span></div></div>'}
+function storyRow(s,tag){var wb=(document.querySelector('meta[name="wwbase"]')||{}).content||'';return '<div class="row" style="--c:'+(COL[tag]||COL.world)+'"><span class="d"></span><div><a class="t" data-h="'+esc(s[0])+'" href="'+wb+'/story/'+esc(s[1])+'/">'+esc(s[0])+'</a><span class="src"><u>'+esc(s[2])+'</u>'+(s[3]>1?' · '+esc(T_('src.count',{n:s[3]})):'')+' · <span data-ts="'+s[4]+'"></span></span></div></div>'}
 // ---- atlas
 var map=document.getElementById('atlas');
 if(map&&D.countries){

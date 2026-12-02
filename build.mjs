@@ -5,7 +5,7 @@ import { fetchRows } from './src/gkg.mjs';
 import { process as processRows, reduce } from './src/process.mjs';
 import { TOPICS } from './src/classify.mjs';
 import { landDots, dotsPath, proj, W, H } from './src/map.mjs';
-import { esc, trunc } from './src/util.mjs';
+import { esc, trunc, slug } from './src/util.mjs';
 import { LEARN, INFO } from './src/learn.mjs';
 import { fetchMarkets } from './src/markets.mjs';
 import { cryptoPanel, marketsPanel, tickerItems, fngCard, moversCard, signalCard, line, L, gauge } from './src/mkpanels.mjs';
@@ -68,6 +68,8 @@ if (process.env.WW_CACHE && fs.existsSync(process.env.WW_CACHE)) {
 // Editorial rule (owner): no Israel coverage anywhere - drop rows that mention Israel before clustering.
 data.rows = data.rows.filter(r => !/israel|tel aviv/i.test(r.title) && !/israel/i.test(r.dom||'') && !/israel/i.test(r.url||'') && !(r.counts && r.counts.IS));
 const { stories: all, byCountry } = processRows(data.rows, { last: data.last });
+const h32 = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(36); };
+for (const s of all) s.slug = (slug(s.title).slice(0, 56).replace(/-$/, '') || 'story') + '-' + h32(s.title);
 const INM = {}; for (const c of Object.values(byCountry)) { const i = ISO2[c.code]; if (i && !INM[i]) INM[i] = c.name; }
 delete WB2.IL;
 const last = data.last;
@@ -91,7 +93,7 @@ console.log('market data', { crypto: M.crypto?.length, fng: M.fng?.length, fx: M
 // ---------- helpers ----------
 const pad = n => String(n).padStart(2, '0');
 const hhmm = d => `${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())} UTC`;
-const S = s => [s.title, s.url, s.dom, s.sources, s.t];
+const S = s => [s.title, s.slug, s.dom, s.sources, s.t];
 function adSlot(id) {
   const a = cfg.ads || {};
   if (a.mode === 'off') return '';
@@ -124,8 +126,8 @@ const pages = [];
 const fngKK = l => ({ 'Extreme Fear': 'fng.xfear', 'Fear': 'fng.fear', 'Neutral': 'fng.neu', 'Greed': 'fng.greed', 'Extreme Greed': 'fng.xgreed' }[l] || 'fng.neu');
 const star = (key, label, href) => `<button class="star" type="button" data-watch="${esc(key)}" data-label="${esc(label)}" data-href="${esc(href)}" aria-pressed="false" data-i18n="act.follow">☆ Follow</button>`;
 const RENDERED = new Set();
-const rowHtml = (s, tag = top(s)) => { RENDERED.add(s.title); return `<div class="row" style="--c:${COLORS[tag]}"><span class="d"></span><div><a class="t" data-h="${esc(s.title)}" href="${esc(s.url)}" target="_blank" rel="nofollow noopener">${esc(s.title)}</a><span class="src"><u>${esc(s.dom)}</u>${s.sources > 1 ? ` · <span data-i18n="src.count" data-v='{"n":${s.sources}}'>${s.sources} sources</span>` : ''} · <span data-ts="${s.t}">${hhmm(new Date(s.t))}</span></span></div></div>`; };
-const tcard = (s, t = top(s)) => { RENDERED.add(s.title); return `<div class="card tcard" style="--c:${COLORS[t]}"><span class="tag">${t}</span><h3><a data-h="${esc(s.title)}" href="${esc(s.url)}" target="_blank" rel="nofollow noopener">${esc(trunc(s.title, 120))}</a></h3><span class="src"><u>${esc(s.dom)}</u>${s.sources > 1 ? ` · <span data-i18n="src.count" data-v='{"n":${s.sources}}'>${s.sources} sources</span>` : ''}</span></div>`; };
+const rowHtml = (s, tag = top(s)) => { RENDERED.add(s.title); return `<div class="row" style="--c:${COLORS[tag]}"><span class="d"></span><div><a class="t" data-h="${esc(s.title)}" href="${H_(`/story/${s.slug}/`)}">${esc(s.title)}</a><span class="src"><u>${esc(s.dom)}</u>${s.sources > 1 ? ` · <span data-i18n="src.count" data-v='{"n":${s.sources}}'>${s.sources} sources</span>` : ''} · <span data-ts="${s.t}">${hhmm(new Date(s.t))}</span></span></div></div>`; };
+const tcard = (s, t = top(s)) => { RENDERED.add(s.title); return `<div class="card tcard" style="--c:${COLORS[t]}"><span class="tag">${t}</span><h3><a data-h="${esc(s.title)}" href="${H_(`/story/${s.slug}/`)}">${esc(trunc(s.title, 120))}</a></h3><span class="src"><u>${esc(s.dom)}</u>${s.sources > 1 ? ` · <span data-i18n="src.count" data-v='{"n":${s.sources}}'>${s.sources} sources</span>` : ''}</span></div>`; };
 
 // ---------- countries for the map ----------
 const countries = Object.values(byCountry).filter(c => c.counts.all >= 4).sort((a, b) => b.counts.all - a.counts.all).slice(0, 90);
@@ -242,7 +244,7 @@ const ccDir = path.join(OUT, 'assets', 'cc'); fs.mkdirSync(ccDir, { recursive: t
 const ccManifest = {};
 for (const c of Object.values(byCountry)) {
   const iso = ISO2[c.code]; if (!iso || ccManifest[iso]) continue;
-  const list = c.stories.slice(0, 10).map(s => { RENDERED.add(s.title); return [s.title, s.url, s.dom, s.sources, s.t]; });
+  const list = c.stories.slice(0, 10).map(s => { RENDERED.add(s.title); return [s.title, s.slug, s.dom, s.sources, s.t]; });
   if (!list.length) continue;
   ccManifest[iso] = c.name;
   fs.writeFileSync(path.join(ccDir, iso + '.json'), JSON.stringify(list));
@@ -332,6 +334,19 @@ page({ path: '/editorial-policy/', title: `Editorial policy | ${cfg.name}`, desc
 page({ path: '/privacy/', title: `Privacy policy | ${cfg.name}`, desc: 'What data this site handles.', body: `<div class="prose"><h1 class="page" data-i18n="f.privacy">Privacy policy</h1>${INFO.privacy}</div>` });
 page({ path: '/contact/', title: `Contact | ${cfg.name}`, desc: 'How to reach us.', body: `<div class="prose"><h1 class="page" data-i18n="f.contact">Contact</h1><p>Found a wrong headline, a mistake in a guide or a copyright concern? Write to us and we will respond.</p>${email}</div>` });
 page({ path: '/404.html', title: `Page not found | ${cfg.name}`, desc: 'Not found.', noindex: true, body: `<div class="prose"><h1 class="page" data-i18n="nf.title">Page not found</h1><p><a href="${H_('/')}" data-i18n="nf.go">Go to the map</a>.</p></div>` });
+
+// ---------- story pages ----------
+for (const s of all) {
+  if (!RENDERED.has(s.title)) continue;
+  const tg = top(s);
+  const srcs = (s.srcs && s.srcs.length ? s.srcs : [{ dom: s.dom, url: s.url }]);
+  page({
+    path: `/story/${s.slug}/`,
+    title: `${trunc(s.title, 90)} | ${cfg.name}`,
+    desc: `${s.sources > 1 ? `Covered by ${s.sources} outlets. ` : ''}Links to the original reports.`,
+    body: `<div class="lay"><div><article class="prose"><span class="tag" style="--c:${COLORS[tg]}">${tg}</span><h1 class="page" data-h="${esc(s.title)}">${esc(s.title)}</h1><p class="note"><span data-i18n="story.first" data-v='{"t":"${hhmm(new Date(s.t))}"}'>First seen ${hhmm(new Date(s.t))} UTC</span> · <span data-i18n="src.count" data-v='{"n":${s.sources}}'>${s.sources} sources</span></p><p data-i18n="story.sum" data-v='{"n":${srcs.length}}'>Covered by ${srcs.length} outlets in the last 24 hours. Links go to the original publishers, who own their content.</p><h2 class="sec" data-i18n="story.links">Original reports</h2>${srcs.map(x => `<div class="row" style="--c:${COLORS[tg]}"><span class="d"></span><div><a class="t" href="${esc(x.url)}" target="_blank" rel="nofollow noopener">${esc(x.dom)} ↗</a></div></div>`).join('')}</article></div><aside>${adSlot('B')}</aside></div>`
+  });
+}
 
 // ---------- files ----------
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });

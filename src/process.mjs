@@ -43,10 +43,11 @@ export function process(rows, { last }) {
       let cc = named || null;
       if (!cc && ranked.length && (ranked[0][1] >= 2 || ranked.length === 1)) cc = ranked[0][0];
       const li = (cc && info[cc]) || (ranked.length ? info[ranked[0][0]] : null) || null;
-      c = { title, url: r.url, dom: r.dom, t: tsOf(r.t), th: r.th, cc, la: li ? li.lat : null, lo: li ? li.lon : null, doms: new Set(), n: 0 };
+      c = { title, url: r.url, dom: r.dom, t: tsOf(r.t), th: r.th, cc, la: li ? li.lat : null, lo: li ? li.lon : null, doms: new Set(), srcs: new Map(), n: 0 };
       clusters.set(key, c);
     }
     c.doms.add(r.dom); c.n++;
+    if (!c.srcs.has(r.dom) && c.srcs.size < 12) c.srcs.set(r.dom, r.url);
     const tt = tsOf(r.t); if (tt < c.t) c.t = tt;
   }
   const now = last.getTime();
@@ -56,7 +57,7 @@ export function process(rows, { last }) {
     const sources = c.doms.size;
     const ageH = Math.max(0, (now - c.t) / 3600e3);
     const score = sources * 3 + Math.min(c.n, 6) + Math.max(0, 6 - ageH * 0.25) + (topics.length ? 1.5 : 0);
-    stories.push({ title: c.title, url: c.url, dom: c.dom, t: c.t, cc: c.cc, la: c.la, lo: c.lo, topics, sources, score });
+    stories.push({ title: c.title, url: c.url, dom: c.dom, t: c.t, cc: c.cc, la: c.la, lo: c.lo, topics, sources, score, srcs: [...c.srcs].map(([dom, url]) => ({ dom, url })) });
   }
   stories.sort((a, b) => b.score - a.score || b.t - a.t);
   // countries
