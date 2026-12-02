@@ -5,8 +5,14 @@
   "hoursBack": 24,
   "filesPerHour": 2,
   "ads": {
-    "mode": "placeholder",
+    "mode": "monetag",
+    "tag": "https://quge5.com/88/tag.min.js",
+    "zone": "318826",
     "client": "",
-    "slots": { "A": "", "B": "", "C": "" }
+    "slots": {
+      "A": "",
+      "B": "",
+      "C": ""
+    }
   }
 }

@@ -100,7 +100,12 @@ function adSlot(id) {
   if (a.mode === 'live' && a.client && a.slots?.[id]) return `<div class="adlive"><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(a.client)}" data-ad-slot="${esc(a.slots[id])}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>`;
   return a.mode === 'placeholder' ? `<div class="ad"><small data-i18n="ad.ph" data-v='{"id":"${id}"}'>ADVERTISEMENT · SLOT ${id}</small><span data-i18n="ad.off">placeholder, ads are off</span></div>` : '';
 }
-const adScript = () => (cfg.ads?.mode === 'live' && cfg.ads.client) ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(cfg.ads.client)}" crossorigin="anonymous"></script>` : '';
+const adScript = () => {
+  const a = cfg.ads || {};
+  if (a.mode === 'live' && a.client) return `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(a.client)}" crossorigin="anonymous"></script>`;
+  if (a.mode === 'monetag' && a.tag && a.zone) return `<script src="${esc(a.tag)}" data-zone="${esc(a.zone)}" async data-cfasync="false"></script>`;
+  return '';
+};
 const NAV = [['/', 'Atlas', 'world', 'nav.atlas'], ['/day/', 'Day', 'world', 'nav.day'], ['/world/', 'World', 'world', 'nav.world'], ['/football/', 'Football', 'football', 'nav.football'], ['/markets/', 'Markets', 'markets', 'nav.markets'], ['/crashes/', 'Crashes', 'crashes', 'nav.crashes'], ['/crypto/', 'Crypto', 'crypto', 'nav.crypto'], ['/countries/', 'Countries', 'general', 'nav.countries'], ['/learn/', 'Learn', 'general', 'nav.learn']];
 const LANGS = `<span class="langwrap" title="Language / اللغة"><select id="wwlang" class="lang" aria-label="Language"><option value="ar" title="العربية">AR</option><option value="en" selected title="English">EN</option><option value="fr" title="Français">FR</option><option value="es" title="Español">ES</option><option value="de" title="Deutsch">DE</option><option value="tr" title="Türkçe">TR</option><option value="ur" title="اردو">UR</option><option value="ru" title="Русский">RU</option></select></span>`;
 function ticker() {
